@@ -83,11 +83,11 @@
                                         <li><a href="/datapersetatkkkbb">Daftar Peserta TKK</a></li>
                                     </ul>
                                 </li>
-                                <li class="menu-item-has-children"><a href="#">Pengawasan</a>
+                                {{-- <li class="menu-item-has-children"><a href="#">Pengawasan</a>
                                     <ul class="sub-menu">
                                         <li><a href="/fetertibusaha">Tertib Usaha </a></li>
                                         <li><a href="/fetertibpemanfaatan">Tertib Pemanfataan</a></li>
-                                        <li><a href="/fetertibpenyelenggaraan">Tertib Penyelenggaran</a></li>
+                                        <li><a href="/fetertibpenyelenggaraan">Tertib Penyelenggaran</a></li> --}}
                                         {{-- <li class="menu-item-has-children"><a href="#">Tertib Jasa Konstruksi</a>
                                             <ul class="sub-menu">
                                                 <li><a href="#">Tertib Jakon Usaha</a></li>
@@ -97,8 +97,8 @@
                                         </li>
                                         <li><a href="#">Kecelakaan Kerja</a></li>
                                         <li><a href="#">Pengawasan BUJK</a></li> --}}
-                                    </ul>
-                                </li>
+                                    {{-- </ul>
+                                </li> --}}
 
                                 {{-- <li class="menu-item-has-children"><a href="#">AHSP</a>
                                     <ul class="sub-menu">
@@ -126,13 +126,13 @@
 
                                     </ul>
                                     </li> --}}
-                                        <li class="menu-item-has-children"><a href="#">Rantai Pasok</a>
+                                        {{-- <li class="menu-item-has-children"><a href="#">Rantai Pasok</a>
                                             <ul class="sub-menu">
                                                 <li><a href="/rantaipasokmaterial">Material Bangunan</a></li>
                                                 <li><a href="/rantaipasokperalatan">Peralatan Konstruksi</a></li>
                                                 <li><a href="/rantaitokobangunan">Toko Bangunan</a></li>
                                             </ul>
-                                        </li>
+                                        </li> --}}
                                         <li class="menu-item-has-children"><a href="#">Peraturan</a>
                                     <ul class="sub-menu">
                                         <li><a href="/perundangundang">Undang-Undang</a></li>
