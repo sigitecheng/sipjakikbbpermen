@@ -55,7 +55,7 @@
                                             <ul class="sub-menu">
                                                 <li><a href="/databujkkontruksi">BUJK Konstruksi</a></li>
                                                 {{-- <li><a href="/databujkkonsultasi">BUJK Konsultasi Konstruksi</a></li> --}}
-                                                <li><a href="/dataasosiasi">Asosiasi Konstruksi</a></li>
+                                                {{-- <li><a href="/dataasosiasi">Asosiasi Konstruksi</a></li> --}}
                                                 <li><a href="/statistikbujk">Data Statistik BUJK</a></li>
                                             </ul>
                                         </li>
