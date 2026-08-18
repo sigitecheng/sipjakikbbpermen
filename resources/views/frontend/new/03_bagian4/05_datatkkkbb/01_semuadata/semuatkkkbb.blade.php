@@ -283,10 +283,10 @@ function updateEntries() {
         Nama Lengkap
     </th>
 
-    <th style="text-align:center; min-width:200px; max-width:200px;">
+    {{-- <th style="text-align:center; min-width:200px; max-width:200px;">
         <i class="bi bi-geo-alt me-1 text-primary"></i>
         Tempat, Tgl Lahir
-    </th>
+    </th> --}}
 
     <th style="text-align:center; min-width:140px; max-width:140px;">
         <i class="bi bi-gender-ambiguous me-1 text-primary"></i>
@@ -298,10 +298,10 @@ function updateEntries() {
         Jenjang
     </th>
 
-    <th style="min-width:320px; max-width:320px;">
+    {{-- <th style="min-width:320px; max-width:320px;">
         <i class="bi bi-house-door me-1 text-primary"></i>
         Alamat
-    </th>
+    </th> --}}
 
     <th style="text-align:center; min-width:140px; max-width:140px;">
         <i class="bi bi-calendar-event me-1 text-primary"></i>
@@ -320,12 +320,12 @@ function updateEntries() {
 
             {{-- <td style="text-align:center;">{{ $item->nik ?? '-' }}</td> --}}
 
-            <td style="text-align:center;">
+            {{-- <td style="text-align:center;">
                {{ $item->ttl
     ? \Carbon\Carbon::parse($item->ttl)->locale('id')->isoFormat('DD MMMM YYYY')
     : '-'
 }}
-            </td>
+            </td> --}}
 
             <td style="text-align:center;">{{ $item->jeniskelamin ?? '-' }}</td>
 
@@ -335,7 +335,7 @@ function updateEntries() {
                 {{ $item->jenjang->jenjang ?? '-' }}
             </td>
 
-            <td style="text-align: left;">{{ $item->alamat ?? '-' }}</td>
+            {{-- <td style="text-align: left;">{{ $item->alamat ?? '-' }}</td> --}}
 
             {{-- <td style="text-align:center;">{{ $item->notelepon ?? '-' }}</td>
 

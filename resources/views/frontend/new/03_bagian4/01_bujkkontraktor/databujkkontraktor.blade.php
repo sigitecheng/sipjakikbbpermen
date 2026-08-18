@@ -262,10 +262,10 @@
         No
     </th>
 
-    <th class="text-center" style="min-width:160px;">
+    {{-- <th class="text-center" style="min-width:160px;">
         <i class="bi bi-diagram-3-fill text-primary"></i>
         Asosiasi
-    </th>
+    </th> --}}
 
     <th class="text-center" style="min-width:220px;">
         <i class="bi bi-building text-primary"></i>
@@ -282,16 +282,16 @@
         No. Telepon
     </th>
 
-    <th class="text-center" style="min-width:200px;">
+    {{-- <th class="text-center" style="min-width:200px;">
         <i class="bi bi-envelope-fill text-primary"></i>
         Email
-    </th>
+    </th> --}}
 
-    <th class="text-center" style="min-width:200px;">
+    {{-- <th class="text-center" style="min-width:200px;">
         <i class="bi bi-card-checklist text-primary"></i>
         Nomor Induk Usaha
-    </th>
-
+    </th> --}}
+{{--
     <th class="text-center" style="min-width:120px;">
         <i class="bi bi-person-badge-fill text-primary"></i>
         PJU
@@ -300,24 +300,24 @@
     <th class="text-center" style="min-width:160px;">
         <i class="bi bi-file-earmark-text-fill text-primary"></i>
         No. Akte
-    </th>
+    </th> --}}
 
-    <th class="text-center" style="min-width:200px;">
+    {{-- <th class="text-center" style="min-width:200px;">
         <i class="bi bi-calendar-check-fill text-primary"></i>
         Tanggal Pengesahan
-    </th>
+    </th> --}}
 
-    <th class="text-center" style="min-width:200px;">
+    {{-- <th class="text-center" style="min-width:200px;">
         <i class="bi bi-pencil-square text-primary"></i>
         Nama Notaris
-    </th>
+    </th> --}}
 
-    <th class="text-center" style="min-width:200px;">
+    {{-- <th class="text-center" style="min-width:200px;">
         <i class="bi bi-patch-check-fill text-primary"></i>
         No. Pengesahan
-    </th>
+    </th> --}}
 
-    <th class="text-center" style="min-width:160px;">
+    {{-- <th class="text-center" style="min-width:160px;">
         <i class="bi bi-file-earmark-pdf-fill text-primary"></i>
         Berkas SBU
     </th>
@@ -325,7 +325,7 @@
     <th class="text-center" style="min-width:220px;">
         <i class="bi bi-layers-fill text-primary"></i>
         Klasifikasi Layanan
-    </th>
+    </th> --}}
 </tr>
 
             </thead>
@@ -333,25 +333,25 @@
             @forelse($data as $item)
                 <tr>
                     <td style="text-align: center;">{{ $loop->iteration }}</td>
-                    <td>{{ $item->asosiasimasjaki->namaasosiasi ?? '-' }}</td>
+                    {{-- <td>{{ $item->asosiasimasjaki->namaasosiasi ?? '-' }}</td> --}}
                     <td>{{ $item->namalengkap ?? '-' }}</td>
                     <td>{{ $item->alamat ?? '-' }}</td>
                     <td>{{ $item->no_telepon ?? '-' }}</td>
-                    <td>{{ $item->email ?? '-' }}</td>
-                    <td>{{ $item->nomorindukberusaha ?? '-' }}</td>
-                    <td>{{ $item->pju ?? '-' }}</td>
-                    <td>{{ $item->no_akte ?? '-' }}</td>
-                  <td>
+                    {{-- <td>{{ $item->email ?? '-' }}</td> --}}
+                    {{-- <td>{{ $item->nomorindukberusaha ?? '-' }}</td> --}}
+                    {{-- <td>{{ $item->pju ?? '-' }}</td>
+                    <td>{{ $item->no_akte ?? '-' }}</td> --}}
+                  {{-- <td>
     {{ $item->tanggal
         ? \Carbon\Carbon::parse($item->tanggal)
             ->locale('id') // set locale ke Indonesia
             ->isoFormat('dddd, DD MMMM YYYY') // format lengkap: Hari, Tanggal Bulan Tahun
         : '-'
     }}
-</td>
-                    <td>{{ $item->nama_notaris ?? '-' }}</td>
-                    <td>{{ $item->no_pengesahan ?? '-' }}</td>
-         <td>
+</td> --}}
+                    {{-- <td>{{ $item->nama_notaris ?? '-' }}</td>
+                    <td>{{ $item->no_pengesahan ?? '-' }}</td> --}}
+         {{-- <td>
     <div>
         @if($item->uploadberkas && file_exists(public_path('storage/' . $item->uploadberkas)))
             <!-- Tombol PDF dari storage -->
@@ -377,7 +377,7 @@
         <i class="bi bi-eye" style="margin-right: 6px; font-size: 16px; color:black;"></i>
         Lihat
     </a>
-</td>
+</td> --}}
 
 
 

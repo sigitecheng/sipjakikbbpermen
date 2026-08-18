@@ -54,7 +54,7 @@
                                          <li class="menu-item-has-children"><a href="#">Badan Usaha Jasa Konstruksi</a>
                                             <ul class="sub-menu">
                                                 <li><a href="/databujkkontruksi">BUJK Konstruksi</a></li>
-                                                <li><a href="/databujkkonsultasi">BUJK Konsultasi Konstruksi</a></li>
+                                                {{-- <li><a href="/databujkkonsultasi">BUJK Konsultasi Konstruksi</a></li> --}}
                                                 <li><a href="/dataasosiasi">Asosiasi Konstruksi</a></li>
                                                 <li><a href="/statistikbujk">Data Statistik BUJK</a></li>
                                             </ul>
@@ -65,12 +65,12 @@
                                                 <li><a href="/datastatistiktkkkbb">Data Statistik TKK KBB</a></li>
                                             </ul>
                                         </li>
-                                         <li class="menu-item-has-children"><a href="#">Profil Paket Pekerjaan</a>
+                                         {{-- <li class="menu-item-has-children"><a href="#">Profil Paket Pekerjaan</a>
                                             <ul class="sub-menu">
                                                 <li><a href="/datapekerjaankbb">Paket Pekerjaan </a></li>
                                                 <li><a href="/datastatistikpaketpekerjaan">Data Statistik Pekerjaan</a></li>
                                             </ul>
-                                        </li>
+                                        </li> --}}
 
 
                                     </ul>
