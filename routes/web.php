@@ -750,10 +750,10 @@ Route::post('/logout', [LoginController::class, 'logout']);
 */
 
 // ------------------------- FRONTEND HALAMAN SERTIFIKAT ANDROID  --------------------------
-Route::get('/sertifikat', [AndroidVersionController::class, 'sertifikatindex']);
-Route::get('/sertifikatpelatihan', [AndroidVersionController::class, 'sertifikatpelatihan']);
-Route::get('/sertifikattkk', [AndroidVersionController::class, 'sertifikattkk']);
-Route::post('/carisertifikat', [AndroidVersionController::class, 'carisertifikat'])->name('cari.sertifikat');
+// Route::get('/sertifikat', [AndroidVersionController::class, 'sertifikatindex']);
+// Route::get('/sertifikatpelatihan', [AndroidVersionController::class, 'sertifikatpelatihan']);
+// Route::get('/sertifikattkk', [AndroidVersionController::class, 'sertifikattkk']);
+// Route::post('/carisertifikat', [AndroidVersionController::class, 'carisertifikat'])->name('cari.sertifikat');
 
 
 // ------------------------- FRONTEND HALAMAN UTAMA MAS JAKI BLORA  --------------------------
