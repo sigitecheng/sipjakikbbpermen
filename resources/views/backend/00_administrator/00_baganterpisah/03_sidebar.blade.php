@@ -825,11 +825,11 @@
           </ul>
         </li>
 
-                <li class="nav-header" style="color: white;">PANDUAN UMUM</li>
+                {{-- <li class="nav-header" style="color: white;">PANDUAN UMUM</li> --}}
 
                   <li class="nav-item">
 
-                    <a href="#" class="nav-link">
+                    {{-- <a href="#" class="nav-link">
                     <!-- Ikon untuk Beranda -->
                     <i class="nav-icon bi bi-house-door" style="color: white;"></i>
                     <p style="color: white">
@@ -837,7 +837,7 @@
                       <!-- Ikon panah kanan (Chevron) -->
                       <i class="nav-arrow bi bi-chevron-right"></i>
                     </p>
-                  </a>
+                  </a> --}}
 
                 <ul class="nav nav-treeview">
 

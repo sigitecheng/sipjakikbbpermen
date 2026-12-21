@@ -96,6 +96,10 @@ use App\Models\tahunpilihan;
 use App\Models\timpembina;
 use App\Models\tupoksi;
 use App\Models\uijk;
+use App\Models\tertibjasakonstruksi;
+use App\Models\surattertibjakonusaha1;
+
+
 // use App\Models\paketpekerjaan;
 use Database\Factories\SkktenagakerjaFactory;
 // use Carbon\Carbon;
@@ -4375,6 +4379,38 @@ berita::create([
     'updated_at' => Carbon::now(),
 ]);
 
+berita::create([
+    'judul' => 'Pelatihan Tenaga Kerja Konstruksi di Desa Cipeundeuy, Kecamatan Cipeundeuy',
+    'user_id' => 1,
+    'gambar' => 'berita/databerita/beritaterbaru11.jpeg',
+    'keteranganberita' => '
+        <p>Bandung Barat, 26–27 November 2026 – Dinas Pekerjaan Umum dan Tata Ruang (DPUTR) Kabupaten Bandung Barat menyelenggarakan kegiatan Pelatihan Tenaga Kerja Konstruksi yang bertempat di wilayah Desa Cipeundeuy, Kecamatan Cipeundeuy, Kabupaten Bandung Barat. Kegiatan ini turut dihadiri oleh Bupati Bandung Barat, Jeje, serta bertujuan untuk meningkatkan kompetensi dan pemahaman tenaga kerja konstruksi terhadap standar teknis dan regulasi yang berlaku.</p>
+
+        <p>Pelatihan yang berlangsung selama dua hari ini diikuti oleh tenaga kerja konstruksi dari berbagai wilayah di Kabupaten Bandung Barat. Materi yang disampaikan meliputi pemahaman standar pelaksanaan pekerjaan konstruksi, keselamatan dan kesehatan kerja (K3), peningkatan kualitas hasil pekerjaan, serta penguatan pemahaman terhadap peraturan perundang-undangan di bidang jasa konstruksi.</p>
+
+        <p>Melalui kegiatan pelatihan ini, diharapkan tenaga kerja konstruksi dapat bekerja secara lebih profesional, tertib administrasi, dan memiliki daya saing yang lebih baik. Kegiatan ini merupakan bagian dari upaya Pemerintah Kabupaten Bandung Barat dalam mendukung peningkatan kualitas sumber daya manusia di sektor jasa konstruksi.</p>
+    ',
+    'tanggal' => '2026-11-26',
+    'created_at' => Carbon::now(),
+    'updated_at' => Carbon::now(),
+]);
+
+
+berita::create([
+    'judul' => 'Pelatihan Tenaga Kerja Konstruksi di Desa Cempaka Mekar, Kecamatan Padalarang',
+    'user_id' => 1,
+    'gambar' => 'berita/databerita/beritaterbaru12.jpeg',
+    'keteranganberita' => '
+        <p>Bandung Barat, 16–17 Desember 2026 – Dinas Pekerjaan Umum dan Tata Ruang (DPUTR) Kabupaten Bandung Barat menyelenggarakan kegiatan Pelatihan Tenaga Kerja Konstruksi yang bertempat di wilayah Desa Cempaka Mekar, Kecamatan Padalarang, Kabupaten Bandung Barat. Kegiatan ini turut dihadiri oleh Bupati Bandung Barat, Jeje, serta bertujuan untuk meningkatkan kompetensi dan pemahaman tenaga kerja konstruksi terhadap standar teknis dan regulasi yang berlaku.</p>
+
+        <p>Pelatihan yang berlangsung selama dua hari ini diikuti oleh tenaga kerja konstruksi dari berbagai wilayah di Kabupaten Bandung Barat. Materi yang disampaikan meliputi pemahaman standar pelaksanaan pekerjaan konstruksi, keselamatan dan kesehatan kerja (K3), peningkatan kualitas hasil pekerjaan, serta penguatan pemahaman terhadap peraturan perundang-undangan di bidang jasa konstruksi.</p>
+
+        <p>Melalui kegiatan pelatihan ini, diharapkan tenaga kerja konstruksi dapat bekerja secara lebih profesional, tertib administrasi, dan memiliki daya saing yang lebih baik. Kegiatan ini merupakan bagian dari upaya Pemerintah Kabupaten Bandung Barat dalam mendukung peningkatan kualitas sumber daya manusia di sektor jasa konstruksi.</p>
+    ',
+    'tanggal' => '2026-12-16',
+    'created_at' => Carbon::now(),
+    'updated_at' => Carbon::now(),
+]);
 
 
 // =================================== ===================================== ===========================
@@ -31499,6 +31535,46 @@ subklasifikasi::create([
     'kode' => 'SP015',
     'pekerjaan' => 'Pekerjaan Lansekap/Pertamanan',
 ]);
+
+
+tertibjasakonstruksi::create([
+    'id' => 1,
+    'penyediastatustertibjakon_id' => null,
+    'surattertibjakonusaha1_id' => 1,
+    'surattertibjakonusaha2_id' => null,
+    'surattertibjakonusaha3_id' => null,
+    'surattertibjakonusaha4_id' => null,
+    'user_id' => 2,
+    'nib' => '2342',
+    'namapekerjaan' => 'Pekerjaan Damkar',
+    'tahunpelaksanaan' => '2025',
+    'namabadanusaha' => 'PT. PUTERA',
+    'pjbu' => 'Budi',
+]);
+
+
+surattertibjakonusaha1::create([
+    'id' => 1,
+    'tertibjasakonstruksi_id' => 1,
+    'tandatangan1_id' => null,
+    'tandatangan2_id' => null,
+    'tandatangan3_id' => null,
+    'namabadanusaha' => 'PT. PUTERA',
+    'statusperizinan' => 'Terverifikasi',
+    'nib' => '2342',
+    'waktupengawasan' => '02/01/2006',
+    'waktupengawasanselesai' => '02/02/2028',
+    'namapaketpekerjaan' => 'Pekerjaan Damkar',
+    'jenisusaha' => 'Pekerjaan Konstruksi',
+    'kesesuaian' => 'Sesuai',
+    'sifatusaha' => 'Umum',
+    'kesesuaiansbu' => 'Sesuai',
+    'subklasifikasi_id' => 14,
+    'kesesuaianklasifikasi' => 'Sesuai',
+    'layananusaha' => 'Pekerjaan Konstruksi',
+    'kesesuaianlayananusaha' => 'Sesuai',
+]);
+
 
 
     }    /**
