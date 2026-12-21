@@ -1551,7 +1551,7 @@
 
             {{-- ===================================== MENU DATA HSP Konstruksi UMum   --}}
             <li class="nav-item">
-                <a href="#" class="nav-link">
+                {{-- <a href="#" class="nav-link">
                   <!-- Ikon untuk HSP Konstruksi Umum -->
                   <i class="nav-icon bi bi-building" style="color: white"></i> <!-- Ikon untuk Konstruksi Umum -->
                   <p style="color: white">
@@ -1559,7 +1559,7 @@
                     <!-- Ikon panah kanan (Chevron) diganti dengan ikon panah -->
                     <i class="nav-arrow bi bi-chevron-right"></i>
                   </p>
-                </a>
+                </a> --}}
 
                 <ul class="nav nav-treeview">
                   <!-- Divisi I -->

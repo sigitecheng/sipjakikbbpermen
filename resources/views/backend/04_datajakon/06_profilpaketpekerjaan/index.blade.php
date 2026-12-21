@@ -208,21 +208,21 @@
                                             <th style="width: 200px; text-align:center;">
                                                 <i class="bi bi-bar-chart" style="margin-right: 5px;"></i>Karakteristik
                                             </th>
-                                            <th style="width: 200px; text-align:center;">
+                                            {{-- <th style="width: 200px; text-align:center;">
                                                 <i class="bi bi-calendar-date" style="margin-right: 5px;"></i>Mulai
                                             </th>
                                             <th style="width: 200px; text-align:center;">
                                                 <i class="bi bi-calendar-check" style="margin-right: 5px;"></i>Selesai
-                                            </th>
-                                            <th style="width: 200px; text-align:center;">
+                                            </th> --}}
+                                            {{-- <th style="width: 200px; text-align:center;">
                                                 <i class="bi bi-check-circle" style="margin-right: 5px;"></i>Status
-                                            </th>
-                                            <th style="width: 200px; text-align:center;">
+                                            </th> --}}
+                                            {{-- <th style="width: 200px; text-align:center;">
                                                 <i class="bi bi-graph-up-arrow" style="margin-right: 5px;"></i>Progress
                                             </th>
                                             <th style="width: 2000px; text-align:center;">
                                                 <i class="bi bi-diagram-3" style="margin-right: 5px;"></i>Satuan Kerja
-                                            </th>
+                                            </th> --}}
                                             {{-- <th style="width: 200px; text-align:center;">
                                                 <i class="bi bi-file-earmark-text-fill" style="margin-right: 5px;"></i>Buat Draft SPK
                                             </th> --}}
@@ -297,12 +297,12 @@
     ];
 @endphp
 
-<td style="text-align: center;">
+{{-- <td style="text-align: center;">
     {{ $months[$item->bulanmulai] ?? '-' }}
 </td>
 <td style="text-align: center;">
     {{ $months[$item->bulanselesai] ?? '-' }}
-</td>
+</td> --}}
 
 
 
@@ -329,7 +329,7 @@
                                             $bgColor = $bulanColors[$id] ?? '#6c757d';
                                             @endphp
 
-                                            <td style="text-align: center;">
+                                            {{-- <td style="text-align: center;">
                                                 <button class="button-hijau"
                                                     style="background-color: {{ $bgColor }}; color: white; border: none; transition: 0.3s;"
                                                     onmouseover="this.style.backgroundColor='white'; this.style.color='black';"
@@ -373,7 +373,7 @@
                                         {{ ucwords(implode(' ', $chunk)) }}<br>
                                     @endforeach
                                 </td>
-
+ --}}
 
                                             {{-- <td style="text-align: center;">
                                                 <div style="display: flex; flex-direction: column; align-items: center;">

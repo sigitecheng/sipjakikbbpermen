@@ -5279,7 +5279,71 @@ kegiatanjaskon::create([
     'updated_at' => now(),
 ]);
 
+kegiatanjaskon::create([
+    'id' => 5,
+    'user_id' => 1,
+    'judul_kegiatan' => 'KECAMATAN CIPEUNDEUY PELATIHAN TENAGA KERJA KONSTRUKSI',
+    'alamat_kegiatan' => 'KANTOR KECAMATAN CIPEUNDEUY, DESA CIPEUNDEUY, KECAMATAN CIPEUNDEUY, KABUPATEN BANDUNG BARAT, JAWA BARAT, INDONESIA',
+    'pengawasanlokasi_id' => '17',
+    'tanggal' => '2026-11-26', // Format tanggal YYYY-MM-DD
 
+    'berita1' => 'dokumentasipelatihan/cipeundey/berita1.jpeg',
+    'berita2' => 'dokumentasipelatihan/cipeundey/berita2.jpeg',
+    'berita3' => 'dokumentasipelatihan/cipeundey/berita3.jpeg',
+    'berita4' => 'dokumentasipelatihan/cipeundey/berita4.jpeg',
+    'berita5' => 'dokumentasipelatihan/cipeundey/berita5.jpeg',
+    'berita6' => 'dokumentasipelatihan/cipeundey/berita6.jpeg',
+    'berita7' => 'dokumentasipelatihan/cipeundey/berita7.jpeg',
+    'berita8' => 'dokumentasipelatihan/cipeundey/berita8.jpeg',
+    'berita9' => 'dokumentasipelatihan/cipeundey/berita9.jpeg',
+    'berita10' => 'dokumentasipelatihan/cipeundey/berita10.jpeg',
+    'berita11' => 'dokumentasipelatihan/cipeundey/berita11.jpeg',
+    'berita12' => 'dokumentasipelatihan/cipeundey/berita12.jpeg',
+    'berita13' => 'dokumentasipelatihan/cipeundey/berita13.jpeg',
+    'berita14' => 'dokumentasipelatihan/cipeundey/berita14.jpeg',
+    'berita15' => 'dokumentasipelatihan/cipeundey/berita15.jpeg',
+    'berita16' => 'dokumentasipelatihan/cipeundey/berita16.jpeg',
+    'berita17' => 'dokumentasipelatihan/cipeundey/berita17.jpeg',
+    'berita18' => 'dokumentasipelatihan/cipeundey/berita18.jpeg',
+    'berita19' => 'dokumentasipelatihan/cipeundey/berita19.jpeg',
+    'berita20' => 'dokumentasipelatihan/cipeundey/berita20.jpeg',
+
+    'created_at' => now(),
+    'updated_at' => now(),
+]);
+
+kegiatanjaskon::create([
+    'id' => 6,
+    'user_id' => 1,
+    'judul_kegiatan' => 'DESA CEMPAKAMEKAR KECAMATAN PADALARANG PELATIHAN TENAGA KERJA KONSTRUKSI',
+    'alamat_kegiatan' => 'DESA CEMPAKAMEKAR, KECAMATAN PADALARANG, KABUPATEN BANDUNG BARAT, JAWA BARAT, INDONESIA',
+    'pengawasanlokasi_id' => '17',
+    'tanggal' => '2026-12-16', // Format tanggal YYYY-MM-DD
+
+    'berita1' => 'dokumentasipelatihan/padalarang/berita1.jpeg',
+    'berita2' => 'dokumentasipelatihan/padalarang/berita2.jpeg',
+    'berita3' => 'dokumentasipelatihan/padalarang/berita3.jpeg',
+    'berita4' => 'dokumentasipelatihan/padalarang/berita4.jpeg',
+    'berita5' => 'dokumentasipelatihan/padalarang/berita5.jpeg',
+    'berita6' => 'dokumentasipelatihan/padalarang/berita6.jpeg',
+    'berita7' => 'dokumentasipelatihan/padalarang/berita7.jpeg',
+    'berita8' => 'dokumentasipelatihan/padalarang/berita8.jpeg',
+    'berita9' => 'dokumentasipelatihan/padalarang/berita9.jpeg',
+    'berita10' => 'dokumentasipelatihan/padalarang/berita10.jpeg',
+    'berita11' => 'dokumentasipelatihan/padalarang/berita11.jpeg',
+    'berita12' => 'dokumentasipelatihan/padalarang/berita12.jpeg',
+    'berita13' => 'dokumentasipelatihan/padalarang/berita13.jpeg',
+    'berita14' => 'dokumentasipelatihan/padalarang/berita14.jpeg',
+    'berita15' => 'dokumentasipelatihan/padalarang/berita15.jpeg',
+    'berita16' => 'dokumentasipelatihan/padalarang/berita16.jpeg',
+    'berita17' => 'dokumentasipelatihan/padalarang/berita17.jpeg',
+    'berita18' => 'dokumentasipelatihan/padalarang/berita18.jpeg',
+    'berita19' => 'dokumentasipelatihan/padalarang/berita19.jpeg',
+    'berita20' => 'dokumentasipelatihan/padalarang/berita20.jpeg',
+
+    'created_at' => now(),
+    'updated_at' => now(),
+]);
 
 // ==========================================================================================================
 laporankegiatan::create([
@@ -6076,8 +6140,18 @@ profiljakonpersonil::create([
 
 // ====================================
 headerberanda::create([
-    'judul' => 'Sistem Informasi Pembina Jasa Konstruksi ',
-    'header' => '/assets/gambarbaru/padalarang1.jpeg',
+    'judul' => 'SIPJAKI',
+    'header' => '/assets/gambarbaru/jakon1.jpeg',
+]);
+
+headerberanda::create([
+    'judul' => 'Tertib Penyelenggaraan & Pengawasan Konstruksi',
+    'header' => '/assets/gambarbaru/jakon2.jpeg',
+]);
+
+headerberanda::create([
+    'judul' => 'Peningkatan Kompetensi Tenaga Kerja Konstruksi',
+    'header' => '/assets/gambarbaru/jakon3.jpeg',
 ]);
 
 headerberanda::create([
@@ -6097,279 +6171,9004 @@ artikeljakonmasjaki::create([
     'berkas'     => '/assets/gambarbaru/Panduan.pdf', // path file
     'keterangan' => 'Artikel ini menjelaskan perubahan alur permohonan akun bagi tenaga kerja konstruksi, yang digunakan untuk pencatatan pengalaman kerja secara resmi sesuai panduan terbaru dari Kementerian.',
 ]);
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. ARIA PUTRA PERKASA',
-    'alamat'             => 'JL. SINDANGSARI RT 01/01 Bandung Barat (Kab.)',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '72.434.350.4-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. BABUL YAMIN',
-    'alamat'             => 'JLN RAYA GADOBANGKONG RT003/003 DS GADOBANGKONG KEC NGAMPRAH KBB',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '02.564.113.5-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. ARIA PUTRA PERKASA',
+//     'alamat'             => 'JL. SINDANGSARI RT 01/01 Bandung Barat (Kab.)',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '72.434.350.4-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. MEDINA INTERNUSA',
-    'alamat'             => 'Kampung Sukawangi RT 01 RW 09 Situwangi Cihampelas Kabupaten Bandung Barat',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '71.887.929.9-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. BABUL YAMIN',
+//     'alamat'             => 'JLN RAYA GADOBANGKONG RT003/003 DS GADOBANGKONG KEC NGAMPRAH KBB',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '02.564.113.5-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. RAHARDJA PUTRA MANDIRI',
-    'alamat'             => 'KOMP. BUMI ADIPURA JL. ADI KEMUNING NO. 31',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '02.789.320.5-429.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. MEDINA INTERNUSA',
+//     'alamat'             => 'Kampung Sukawangi RT 01 RW 09 Situwangi Cihampelas Kabupaten Bandung Barat',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '71.887.929.9-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. SAHABAT BERLIAN GROUP',
-    'alamat'             => 'Jl. Gedong Lima No 14 RT 04, Kertajaya Kab. Bandung Barat',
-    'no_telepon'         => '02286802019',
-    'email'              => null,
-    'nomorindukberusaha' => '41.206.054.3-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. RAHARDJA PUTRA MANDIRI',
+//     'alamat'             => 'KOMP. BUMI ADIPURA JL. ADI KEMUNING NO. 31',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '02.789.320.5-429.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'PT. PATAKA NOAHSANTARA INDONESIA',
-    'alamat'             => 'Kavling Sawah Lega, Kel. Cihanjuang, Kec. Parongpong, Kab. Bandung Barat, Prov. Jawa Barat',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '42.355.341.1-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. SAHABAT BERLIAN GROUP',
+//     'alamat'             => 'Jl. Gedong Lima No 14 RT 04, Kertajaya Kab. Bandung Barat',
+//     'no_telepon'         => '02286802019',
+//     'email'              => null,
+//     'nomorindukberusaha' => '41.206.054.3-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. ABBAS KUSUMA',
-    'alamat'             => 'PERUM BATUJAJAR INDAH JL. ASTER IV B26 BATUJAJAR BANDUNG BARAT',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '76.272.442.5-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'PT. PATAKA NOAHSANTARA INDONESIA',
+//     'alamat'             => 'Kavling Sawah Lega, Kel. Cihanjuang, Kec. Parongpong, Kab. Bandung Barat, Prov. Jawa Barat',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '42.355.341.1-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. ABDILLAH PRATAMA',
-    'alamat'             => 'Kp. Saapan RT 06/02 Desa Cipatik - Cihampelas',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '72.216.217.9-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. ABBAS KUSUMA',
+//     'alamat'             => 'PERUM BATUJAJAR INDAH JL. ASTER IV B26 BATUJAJAR BANDUNG BARAT',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '76.272.442.5-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. ADIL',
-    'alamat'             => 'Kp. Andir RT 04 RW 15 Padalarang',
-    'no_telepon'         => null,
-    'email'              => null,
-    'nomorindukberusaha' => '31.669.323.3-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. ABDILLAH PRATAMA',
+//     'alamat'             => 'Kp. Saapan RT 06/02 Desa Cipatik - Cihampelas',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '72.216.217.9-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id' => 1,
-    'asosiasimasjaki_id'   => 1,
-    'user_id'             => 1,
-    'namalengkap'        => 'CV. AIR MULTI DIGITAL',
-    'alamat'             => 'KP. CISINTOK RT/RW 003/004 CIHANJUANG, PARONGPONG',
-    'no_telepon'         => '082127688527',
-    'email'              => null,
-    'nomorindukberusaha' => '40.180.399.4-421.000',
-    'pju'                => null,
-    'no_akte'            => null,
-    'tanggal'            => now(),
-    'nama_notaris'       => null,
-    'no_pengesahan'      => null,
-    'uploadberkas'       => null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. ADIL',
+//     'alamat'             => 'Kp. Andir RT 04 RW 15 Padalarang',
+//     'no_telepon'         => null,
+//     'email'              => null,
+//     'nomorindukberusaha' => '31.669.323.3-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id'=>1,
-    'asosiasimasjaki_id'=>1,
-    'user_id'=>1,
-    'namalengkap'=>'CV. AMARTA HUTAMA',
-    'alamat'=>'Jl. Bekatonik No.2 RT.006/014 Kel.Cikutra Kec. Cibeunying Kidul',
-    'no_telepon'=>null,
-    'email'=>null,
-    'nomorindukberusaha'=>'31.606.439.3-423.000',
-    'pju'=>null,
-    'no_akte'=>null,
-    'tanggal'=>now(),
-    'nama_notaris'=>null,
-    'no_pengesahan'=>null,
-    'uploadberkas'=>null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id' => 1,
+//     'asosiasimasjaki_id'   => 1,
+//     'user_id'             => 1,
+//     'namalengkap'        => 'CV. AIR MULTI DIGITAL',
+//     'alamat'             => 'KP. CISINTOK RT/RW 003/004 CIHANJUANG, PARONGPONG',
+//     'no_telepon'         => '082127688527',
+//     'email'              => null,
+//     'nomorindukberusaha' => '40.180.399.4-421.000',
+//     'pju'                => null,
+//     'no_akte'            => null,
+//     'tanggal'            => now(),
+//     'nama_notaris'       => null,
+//     'no_pengesahan'      => null,
+//     'uploadberkas'       => null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id'=>1,
-    'asosiasimasjaki_id'=>1,
-    'user_id'=>1,
-    'namalengkap'=>'CV. ANJA DEVA DIVA',
-    'alamat'=>'CIPANJI CIHAMPELAS NO.26 RT/RW 004/001 CIHAMPELAS KABUPATEN BANDUNG BARAT',
-    'no_telepon'=>'081324424343',
-    'email'=>null,
-    'nomorindukberusaha'=>'39.845.618.6-421.000',
-    'pju'=>null,
-    'no_akte'=>null,
-    'tanggal'=>now(),
-    'nama_notaris'=>null,
-    'no_pengesahan'=>null,
-    'uploadberkas'=>null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id'=>1,
+//     'asosiasimasjaki_id'=>1,
+//     'user_id'=>1,
+//     'namalengkap'=>'CV. AMARTA HUTAMA',
+//     'alamat'=>'Jl. Bekatonik No.2 RT.006/014 Kel.Cikutra Kec. Cibeunying Kidul',
+//     'no_telepon'=>null,
+//     'email'=>null,
+//     'nomorindukberusaha'=>'31.606.439.3-423.000',
+//     'pju'=>null,
+//     'no_akte'=>null,
+//     'tanggal'=>now(),
+//     'nama_notaris'=>null,
+//     'no_pengesahan'=>null,
+//     'uploadberkas'=>null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id'=>1,
-    'asosiasimasjaki_id'=>1,
-    'user_id'=>1,
-    'namalengkap'=>'CV. ANUGRAH MITRA REMPEG',
-    'alamat'=>'Kp. Cigatrot Tengah RT.01 RW.05 Desa Tenjolaut Kecamatan Cikalong Wetan',
-    'no_telepon'=>null,
-    'email'=>null,
-    'nomorindukberusaha'=>'74.969.533.4-421.000',
-    'pju'=>null,
-    'no_akte'=>null,
-    'tanggal'=>now(),
-    'nama_notaris'=>null,
-    'no_pengesahan'=>null,
-    'uploadberkas'=>null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id'=>1,
+//     'asosiasimasjaki_id'=>1,
+//     'user_id'=>1,
+//     'namalengkap'=>'CV. ANJA DEVA DIVA',
+//     'alamat'=>'CIPANJI CIHAMPELAS NO.26 RT/RW 004/001 CIHAMPELAS KABUPATEN BANDUNG BARAT',
+//     'no_telepon'=>'081324424343',
+//     'email'=>null,
+//     'nomorindukberusaha'=>'39.845.618.6-421.000',
+//     'pju'=>null,
+//     'no_akte'=>null,
+//     'tanggal'=>now(),
+//     'nama_notaris'=>null,
+//     'no_pengesahan'=>null,
+//     'uploadberkas'=>null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id'=>1,
-    'asosiasimasjaki_id'=>1,
-    'user_id'=>1,
-    'namalengkap'=>'CV. ARA CITRA TAMA',
-    'alamat'=>'Simpang Gang Kapten Ishak No 11B Karang Mekar Cimahi Tengah',
-    'no_telepon'=>'082116139994',
-    'email'=>null,
-    'nomorindukberusaha'=>'62.266.633.7-421.000',
-    'pju'=>null,
-    'no_akte'=>null,
-    'tanggal'=>now(),
-    'nama_notaris'=>null,
-    'no_pengesahan'=>null,
-    'uploadberkas'=>null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id'=>1,
+//     'asosiasimasjaki_id'=>1,
+//     'user_id'=>1,
+//     'namalengkap'=>'CV. ANUGRAH MITRA REMPEG',
+//     'alamat'=>'Kp. Cigatrot Tengah RT.01 RW.05 Desa Tenjolaut Kecamatan Cikalong Wetan',
+//     'no_telepon'=>null,
+//     'email'=>null,
+//     'nomorindukberusaha'=>'74.969.533.4-421.000',
+//     'pju'=>null,
+//     'no_akte'=>null,
+//     'tanggal'=>now(),
+//     'nama_notaris'=>null,
+//     'no_pengesahan'=>null,
+//     'uploadberkas'=>null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id'=>1,
-    'asosiasimasjaki_id'=>1,
-    'user_id'=>1,
-    'namalengkap'=>'CV. ARAFAL MANDIRI PRODUCTION',
-    'alamat'=>'PONDOK PADALARANG INDAH D NO 06 RT 01 RW 027 PADALARANG',
-    'no_telepon'=>'081223788265',
-    'email'=>null,
-    'nomorindukberusaha'=>'94.644.978.2-421.000',
-    'pju'=>null,
-    'no_akte'=>null,
-    'tanggal'=>now(),
-    'nama_notaris'=>null,
-    'no_pengesahan'=>null,
-    'uploadberkas'=>null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id'=>1,
+//     'asosiasimasjaki_id'=>1,
+//     'user_id'=>1,
+//     'namalengkap'=>'CV. ARA CITRA TAMA',
+//     'alamat'=>'Simpang Gang Kapten Ishak No 11B Karang Mekar Cimahi Tengah',
+//     'no_telepon'=>'082116139994',
+//     'email'=>null,
+//     'nomorindukberusaha'=>'62.266.633.7-421.000',
+//     'pju'=>null,
+//     'no_akte'=>null,
+//     'tanggal'=>now(),
+//     'nama_notaris'=>null,
+//     'no_pengesahan'=>null,
+//     'uploadberkas'=>null,
+// ]);
 
-bujkkontraktor::create([
-    'bujkkontraktorsub_id'=>1,
-    'asosiasimasjaki_id'=>1,
-    'user_id'=>1,
-    'namalengkap'=>'CV. ARKANZA WIJAYA MANDIRI',
-    'alamat'=>'Kp. Ngamprah Kaler RT 03 RW 07 Bandung Barat',
-    'no_telepon'=>null,
-    'email'=>null,
-    'nomorindukberusaha'=>'27.011.602.3-421.000',
-    'pju'=>null,
-    'no_akte'=>null,
-    'tanggal'=>now(),
-    'nama_notaris'=>null,
-    'no_pengesahan'=>null,
-    'uploadberkas'=>null,
-]);
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id'=>1,
+//     'asosiasimasjaki_id'=>1,
+//     'user_id'=>1,
+//     'namalengkap'=>'CV. ARAFAL MANDIRI PRODUCTION',
+//     'alamat'=>'PONDOK PADALARANG INDAH D NO 06 RT 01 RW 027 PADALARANG',
+//     'no_telepon'=>'081223788265',
+//     'email'=>null,
+//     'nomorindukberusaha'=>'94.644.978.2-421.000',
+//     'pju'=>null,
+//     'no_akte'=>null,
+//     'tanggal'=>now(),
+//     'nama_notaris'=>null,
+//     'no_pengesahan'=>null,
+//     'uploadberkas'=>null,
+// ]);
+
+// bujkkontraktor::create([
+//     'bujkkontraktorsub_id'=>1,
+//     'asosiasimasjaki_id'=>1,
+//     'user_id'=>1,
+//     'namalengkap'=>'CV. ARKANZA WIJAYA MANDIRI',
+//     'alamat'=>'Kp. Ngamprah Kaler RT 03 RW 07 Bandung Barat',
+//     'no_telepon'=>null,
+//     'email'=>null,
+//     'nomorindukberusaha'=>'27.011.602.3-421.000',
+//     'pju'=>null,
+//     'no_akte'=>null,
+//     'tanggal'=>now(),
+//     'nama_notaris'=>null,
+//     'no_pengesahan'=>null,
+//     'uploadberkas'=>null,
+// ]);
+
 
 // -----------
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEKAR JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.144.875.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BETON ELEMENINDO PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.149.452.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARTIKA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.150.492.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEGA SUKMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.155.563.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INDRA NUGRAHA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.167.119.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANUGERAH PRIMA RAHARJA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.198.166.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAPI INDAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.199.372.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AGUNG BANDUNG',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.206.423.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'YUSTA MARGARAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.208.421.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIFQI ANUGRAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.216.159.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GATRA KENCANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.216.221.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GUNA SARANA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.223.776.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MOBAR SARANA ENERGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.224.453.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TUNAS PRIMA DARSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.226.675.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'YASUBA DWI PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.247.387.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIPTA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.252.607.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HARMONI ARTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.256.425.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AZALIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.261.769.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRADA NUSANTARA TEKNIKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.270.324.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BHRAMAASTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.276.119.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SKALA CIPTA IDEA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.276.165.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PINISI ELEKTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.278.906.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NAGA MAS BALI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.331.237.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANUGRAH BUANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.332.763.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BIJAR MULTI SARANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'00.375.596.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAGITARIUS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.104.415.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAGITARIUS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.104.415.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIGA ARGA KENCANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.240.498.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MULTICIPTA RANCANA SELARAS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.240.590.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARNASTA MEGA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.270.831.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MAHIRA BUANA KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.387.231.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SUBUR MAJU TEKNIK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.397.118.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRI SACITA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.427.739.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEKAR JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.448.759.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAHARJA MASKAR PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.465.388.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BETON ELEMENINDO PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.494.520.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PARLINA PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.494.533.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARSETA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.494.618.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BUANA SARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.504.910.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARTIKA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.504.925.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LINGGAKARYA TIRTAKENCANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.504.985.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ECOPLAN REKABUMI INTERCONSULT',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.531.485.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SINDANG JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.531.505.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SRIMAHI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.531.520.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEGA SUKMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.555.631.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KURNIA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.645.152.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JEMBAR ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.671.177.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INDRA NUGRAHA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.671.196.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BOJONG SARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.671.210.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SATRYA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.723.522.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INDRYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.778.208.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIRATA KARYA LESTARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.818.356.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GOLDAS MAHASUAR KONSULTINDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.990.682.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAPI INDAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'01.993.720.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ESCO MURTI PRADANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.011.901.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MITRA BARAJASA ADITAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.054.582.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AGUNG BANDUNG',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.064.231.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIGA SAUDARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.064.508.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SUKSES BERSAMA KITA KITA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.098.778.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIMBA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.101.415.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.101.538.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PASIPIC',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.107.925.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'EXPERT INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.111.416.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUTIARA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.113.689.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KAYU MANIS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.115.135.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINTANGBARAT PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.145.797.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRI MANUNGGAL KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.161.322.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINA SARANA PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.161.325.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CITRA JAYA PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.161.326.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INTAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.161.347.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIFQI ANUGRAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.161.598.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'YDP USAHA PERDANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.161.655.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GATRA KENCANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.162.211.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA USAHA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.162.265.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LINTAS PERSADA MANUNGGAL',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.204.323.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GUNA SARANA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.237.765.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MOBAR SARANA ENERGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.244.532.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARSYILA KARUNIA LESTARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.251.380.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SHATSAKA SINERGI UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.253.842.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TUNAS PRIMA DARSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.266.750.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINA ARYA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.267.129.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MANGUNTAMA REKA PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.363.135.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MITRA ALAM MAKMUR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.448.135.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'YASUBA DWI PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.473.876.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIPTA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.526.070.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BETON ELEMENINDO PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.526.208.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GRAHA TEKNIK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.526.212.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BERKAH JAYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.526.235.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINA KREASI NUSANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.544.358.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PURI KENCANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.544.662.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIGA PUTRA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.544.793.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INDOLAND PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.544.795.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BABUL YAMIN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.564.113.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GRIYA CITRA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.564.335.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AZALIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.617.694.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'YAMAKUBI ENGINEERING SERVICES',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.654.607.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRADA NUSANTARA TEKNIKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.703.245.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CHANDRA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.012.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BANGKIT SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.043.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BARAT MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.051.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DAYA UNGGUL PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.128.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAFI PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.139.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SYAM KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.153.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BHRAMAASTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.192.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HANJUANG',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.438.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GUMAS JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.456.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SUDUT SIKU',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.520.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIJAYA KUSUMAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.630.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SKALA CIPTA IDEA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.655.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LECSA BUANA REKANANTI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.761.957.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SULASTRI PRASASTI INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'02.864.650.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'EMZIN TRACTOR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.115.382.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUNGGARAN JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.121.270.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DARMA PREMAMANDALA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.123.323.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NAGA MAS JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.127.077.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PERMATA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.127.698.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GALLIARIA PROSPERA ETERNA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.131.446.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIPTA RUPA PERTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.144.291.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DWI MAKMUR JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.145.597.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JATI JAYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.145.900.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIJAYA KUSUMAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.146.326.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MITRA ASIATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.150.337.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MULTI KARYA TEHNIK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.161.328.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MITRA SAGULING SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.169.509.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEMAR USAHA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.170.073.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEOSAINS ENJINIRING NUSANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.303.785.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CITRA PESONA CISALAK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.327.634.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANUGRAH BUANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.327.636.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARKIDES ASIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.344.747.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BIJAR MULTI SARANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.755.964.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIRE ARTI IMAJI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.908.231.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'VITO LAKSANA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.912.800.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RASTIC KEENANDRA KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.988.421.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JAWARA BANDUNG RAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'03.995.297.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIRATMA MAKMUR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'04.057.133.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HIRAFI TUNAS MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'04.166.443.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WERKUDARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'04.180.594.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CRYSTAL INDO BAJA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'04.375.942.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BUMI PARAHYANGAN LASTARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'04.618.306.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NAREND GLOBAL UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'05.047.517.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TATAMI MULIA INDAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'05.322.356.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALPHA BETA ENGINEERING',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'05.370.042.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HIKARU LANDS ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'05.514.055.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BERKAH BUILTUP MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.007.667.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KREASI PROPERTI PARAHYANGAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.119.834.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HALIMUN JAYA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.124.624.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TANTI JAYA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.134.391.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'QOLBI KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.149.259.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BALQIS KONSULINDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.241.361.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALIFHAN JAYA PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.254.933.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARTHA BUANA ANANTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.364.786.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUAMALAH CONSTRUCTION',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.365.352.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA SELARAS BETON',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.523.613.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KALINGGA MURDA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.532.309.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BEGJA KAMAYANGAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.532.627.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARANG NUSA KONSTRUKSINDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.534.009.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SEMESTA DIRAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.541.989.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARTAVIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'06.620.319.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KANCA WALUYA INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.014.371.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GALUH PUSAKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.042.253.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BUMI AGRO TECHNOLOGY',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.191.411.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARIA PUTRA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.243.435.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DAIVA INDO ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.296.661.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIDYA PERMATA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.312.964.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUARA RIZKY ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.375.838.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LESTARI TEKNIK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.412.098.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ADITYA PUTRA KARYA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.447.652.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DJONG JAVA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.452.016.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUARA KARYA NUSANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.492.618.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MITRA SEJATI BANGUN PRIMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.495.072.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANGNGA STUDIO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.534.824.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'FAZA PERSADA INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.578.636.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINTANG TIMUR INTERNASIONAL',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.620.337.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BARUNA MEDIKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.625.038.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIFANA JAYA PERDANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.633.867.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INTERINDO TRI SINERGY UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.636.785.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIKATNA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.654.426.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RESMANA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'07.680.395.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HIZWELL SEJAHTERA INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.067.245.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DAHLIA KENCANA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.071.015.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAKATA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.105.242.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SURYA JAYA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.191.364.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'REKA JAYA KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.337.537.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIBURUPA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.382.274.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MERDEKA SAKTI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.383.252.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MARKO WIJAYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.404.298.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HANNAN PERMAI SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.407.434.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAFIANA PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.483.810.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TATA HIJAU ASRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'08.581.322.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BEDJA ENJINIRING KONSULTAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.030.668.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SATRIA WAHYUDIN PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.039.004.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALFARIZI PUTRA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.050.675.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DIMETRIK DISAIN INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.058.537.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MONTA CAKRA TEKNOLOGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.077.056.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SETIA MANDIRI CO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.146.973.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SURYA PUTRA PERDANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.160.557.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARUNIA JAYAABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.298.482.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MANDALA GEOTEKNIKA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.322.764.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DEANNOVA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.430.146.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAMA SHINTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.435.256.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAI RAKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.440.202.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ILI LESTARI INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.475.400.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DEFRETECH JAYA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.536.982.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'REVAN ANUGRAH PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.546.567.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CAHAYA PARAHYANGAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'09.611.036.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HYOSHII MITRA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BANDUNG CIPTA VENTURA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARDA KARYA CORP',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALBIAN MITRA TERPADU',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CHANDRA PERKASA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAYYAR ENFASCO ENGINEERING',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MADANI TELEMATRIX SOLUSINDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AL FATH CONSTRUCTION',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BHRAMA ASTRA GRAHATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SETYA UNGGUL PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRI MITRA HARSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BANGUN RAHARJA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PURWA MADYA CIPTALOKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINA ARTHA KREASI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAGA ARTA MULIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SATRIYO PRAKOSO UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TANI MULYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIN JAYA KONSTRUKSI INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HAMSHA KARUNIA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HIKMAH ARKAN JAYA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MAHARDIKA HUTAMA ARTHA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALKYRA FANE KARSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ZENITH JAYA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GLOBAL MITRA SUKSES',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PATRAKOMALA KARYA LESTARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEGA CIPTA LESTARI KONTRAKTOR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BERKAT LESTARI SELARAS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAKATA PAKUAN KONSTRUKSINDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PUSAKA TIRTA JASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BIRU PERKASA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TUNGGAL JAYA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAGARA AMARTA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'APEX BOILER EQUIPMENT INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ROYAL LALU ASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.000.000.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PILLAR ENGINEERING DESIGN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.910.312.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LIN DIAN ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.910.312.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARYA PUTRA KONS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'10.910.312.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ZHONGBO CONSTRUCTION INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'12.483.160.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARNASTA MEGA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'12.708.314.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIGA AKUR JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'12.842.859.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PUTRA RAMA SINERGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'12.892.897.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BAZAA INTAN UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'13.788.766.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MAHKOTA REKA CITRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'13.873.463.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PARADIS AGHNA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'20.805.382.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIMBA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.014.151.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.015.389.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MIRA CAHAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.051.152.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ADITYA PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.089.945.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AGRO KARDA SUDISA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.100.113.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KUSUMAH DILAGA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.109.114.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'EXPERT INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.114.166.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CITRA KENCANA AGUNG',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.133.336.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUTIARA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.136.897.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KAYU MANIS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.151.356.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PARADYGMA CIPTA SELARAS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.381.809.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINTANGBARAT PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'21.457.978.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AMBASSADOR JAYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'22.509.863.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIPTA ASRI BERDIKARI KONTRAKTOR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'28.592.251.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIDEN JAYA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.166.373.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TAMBAMAS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.166.867.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PANARIS UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.176.329.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INDOTEKNIK PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.188.318.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUNGGARAN JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.212.707.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CV. CITRA INDAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.232.377.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DARMA PREMAMANDALA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.233.237.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NAGA MAS JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.270.774.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PERMATA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.276.980.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIGA PUTRA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.279.321.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LAUTAN ENERGY SERVICE',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.281.710.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GALLIARIA PROSPERA ETERNA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.314.464.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARTIKA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.355.202.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUSTIKA MULYAGUNA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.364.307.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIPTA RUPA PERTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.442.916.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SINAR PUSAKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.453.637.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DWI MAKMUR JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.455.979.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA PANCAWATI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.459.906.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIJAYA KUSUMAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.463.267.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BUKIT KUPU - KUPU',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.464.778.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PUTRI KEMBAR SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.479.139.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'REKA BAHANATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.486.047.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BETON ELEMEN PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.493.290.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MITRA ASIATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.503.378.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINTANG ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.519.161.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEOCON REKACIPTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.519.335.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RUANG HIJAU',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.535.592.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DUO KARYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.559.632.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PUTRA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.585.190.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MULTI KARYA TEHNIK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.613.288.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BUNDA AULIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.624.406.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ADRIAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.642.268.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CV. ADIL',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.669.323.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PUSAKA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.672.260.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANJASMORO PERDANA SUKSES',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.683.474.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HUNI KARYA PARAHYANGAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.691.977.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEMAR MEMBANGUN BANGSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.700.674.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEMAR USAHA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.700.739.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INDO BARU PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.713.120.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAHKA PUTRA ENGINEERING',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.713.163.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DWI PUTERI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.749.758.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CAKRA INDO PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.773.529.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEHA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'31.821.119.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEMILANG SENTOSA BERKAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.023.155.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAMDANI MAJU BERSAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.091.331.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'VITO LAKSANA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.128.003.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HARMONI ASRIINDO SEMESTAJAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.204.883.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GIRI AGRO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.259.549.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALBIRRU PESONA MAHARDIKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.335.781.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SANGKURIANG OUTDOOR SERVICES',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.605.376.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANJA DEVA DIVA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.845.618.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BREWS SINERGI INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'39.940.838.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JITU MITRA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'40.000.947.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIRATMA MAKMUR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'40.571.331.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'REKA GRHA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'40.962.488.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAJA DESAIN KONSULTAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'41.006.977.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HIRAFI TUNAS MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'41.664.438.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WERKUDARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'41.805.947.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LUTHFI ANUGRAH PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'41.897.583.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIZQON AL WASI SALONDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'42.201.711.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA DIMENSI KONSUL',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'42.691.621.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ADI PRATAMA TEKNIK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'42.885.354.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALGADINO GARDEN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'43.270.858.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAFINDO JAYA LAKSANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'43.403.965.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAJA GHANI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'43.485.781.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KING ARLIE KONTRAKTOR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'43.485.907.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA ANNAZWA CONSTRUCTION',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'43.631.007.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GUNUNG SANGGAR TUJUH ENAM',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'43.696.256.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'INTI MAKMUR REZEKI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'50.760.829.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DUA TIGA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'50.772.447.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KAHURIPAN BERKAH ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'50.784.191.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SEJATI ADHYAKSA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'53.019.104.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ESBEPE KARYA USAHA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'53.378.695.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAJATI LOGAM MULYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'53.388.134.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AKRA ANINDHA MULIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'53.520.636.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KRIYA MAKMUR SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'53.691.349.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARI PUTRA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'53.849.958.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BAROKAH MAJU PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'60.036.758.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA MEGAH KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'60.594.379.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NIANDAYA KARYA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'60.687.543.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MANDALA PURWA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'60.777.283.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'QOLBI KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'61.492.599.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SABDA AMA PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'62.393.521.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BERKAH PUTRA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'62.805.127.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'VENTURI AZIMA MAHARANI PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'62.853.350.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PUTRA ALFARIZQI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'62.985.949.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'EKA BANGUN SEJATI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.139.492.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIRTA WANGI SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.317.155.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KALINGGA MURDA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.323.093.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BEGJA KAMAYANGAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.326.271.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'META AGRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.412.549.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SEMESTA DIRAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.419.895.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ADIKARYA WIJAYA KUSUMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.500.208.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAJIB PUTRA BAROKAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'65.623.902.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JATRA NUSA ENERGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'66.004.304.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAMANA SAKTI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'66.176.247.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRIJAYA SAKTI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'66.216.715.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BAHTERA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'66.295.914.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MULTI ELEMEN SENTOSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'66.596.470.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRI HAZNA PERTIWI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'66.982.387.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KANCA WALUYA INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'70.143.713.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GALUH PUSAKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'70.422.536.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIZKIA JASA SARANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'70.593.636.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NAN\'N SURYA SAPUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.001.726.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAKA JAYA MAKMUR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.002.732.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TUNAS UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.064.148.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BATARA SAKTI PERDANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.132.974.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HANIF TUNGGAL MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.166.296.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CENDRAWASIH MILIK KITA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.236.056.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JAGAT DIR GANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.265.873.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CEMPAKA TERANIKA PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.451.117.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BELANI GLOBAL PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.698.058.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEDINA INTERNUSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.887.929.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HANJUANG CIPTA ENERGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'71.891.790.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MANGUNTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'72.173.507.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ABDILLAH PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'72.216.217.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIPAGERAN CIPTA GUNA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'72.338.510.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARIA PUTRA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'72.434.350.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JAYA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'72.674.385.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DAIVA INDO ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'72.966.615.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MULTI MULYA PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'72.998.325.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIDYA PERMATA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'73.129.647.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA CIPTA GIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'73.240.098.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUARA RIZKY ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'73.758.380.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LESTARI TEKNIK',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.120.984.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARSIKON TATA WEWENGKON',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.470.510.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ADITYA PUTRA KARYA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.476.525.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DJONG JAVA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.520.164.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AQMAL JAYA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.558.557.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'FREDY NUGRAHA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.563.275.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BERKAH KARUNIA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.590.199.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GIANITA BANGUN PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.785.824.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUARA KARYA NUSANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.926.180.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BERLIAN DARMA HUTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.958.104.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AMR (ANUGRAH MITRA REMPEG)',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'74.969.533.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NAUFALINDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.098.242.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SINDANG KASIH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.236.292.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIKSA BUANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.273.328.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANGNGA STUDIO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.348.240.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEBRINA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.363.220.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SUBUR ABADI PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.476.287.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GUNA BANGUN UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.713.364.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'FAZA PERSADA INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'75.786.360.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PARAMA GLOBAL MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.039.835.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAMUDERA ANUGERAH SUGIH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.199.800.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BARUNA MEDIKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.250.381.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ABBAS KUSUMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.272.442.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SURYA SUKMA JATI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.308.740.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIFANA JAYA PERDANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.338.678.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEGACIPTA NUSANTARA ENGINEERING',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.452.361.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RESMANA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.803.955.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NATA ENDAH SENTOSA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'76.941.760.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HARI SURYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.135.240.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BANGUN SARANA PRASARANA NUSANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.158.530.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAMADHAN PUTRA TEKNIK MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.194.152.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DHARRUL',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.235.622.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BINTANG INSAN NUSANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.367.513.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RASHYA KAINDRA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.540.245.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SINAR IVANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.671.852.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HIZWELL SEJAHTERA INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.672.454.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DAHLIA KENCANA PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.710.157.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ANDALAN DESAIN ENGINEERING',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'80.872.585.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BETANG ANUGERAH ABADI DEVELOPER',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'81.190.805.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'METRIKA WIDHI UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'81.667.669.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SURYA JAYA KONSTRUKSI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'81.913.649.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'LOYAL JAYA ENERGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'82.137.740.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'FAEYZA FAIQ',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'82.330.415.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AKATARA KHARISMA SINERGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'82.360.016.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SEKAR WANGI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'82.421.796.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DIMENSI BAHANA LESTARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'82.653.508.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARIDZKA EKSPRES OPERATOR NUSANTARA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.039.632.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PELITA PERSADA REKAYASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.180.584.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TALAGA UTAMA KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.375.344.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'REKA JAYA KARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.375.373.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA PENTA MARRIKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.475.976.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RUMAH MULIA INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.544.471.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PURNAMA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.731.605.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CIPTA MUNAZAR',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.748.567.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MERDEKA SAKTI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.832.528.0-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SINERGI KARSA UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'83.894.033.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MARKO WIJAYA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'84.042.983.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GRHA SQUARE LIVING',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'84.108.428.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALTA FABRIKA MAXIMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'84.436.812.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WIYATA BHAKTI MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'84.657.573.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PARAHYANGAN TEKNIKA PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'84.802.805.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TATA HIJAU ASRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'85.813.227.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PUTRA SEJATI BERKARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.232.725.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARTIKA JAYA KONTRUKSINDO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.267.030.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ISA HIRA JARISU',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.282.428.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JAYA CIPTA SEMESTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.320.899.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUARRA JAYA SARANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.406.171.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIRTONADI DETO KARYATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.472.325.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRISULA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.549.833.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MALAKA SETIA BERKARYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'86.761.357.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAS GEODESAIN KONSULTAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.050.738.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KERAMAT DOA SEPUH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.148.982.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BEDJA ENJINIRING KONSULTAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.306.680.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIGA DARA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.336.594.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAHMA AULIA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.337.834.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RIKSA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.371.268.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SATRIA WAHYUDIN PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.390.048.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ALFARIZI PUTRA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.506.756.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MAYA BUANA TIRTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.532.329.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GURAT UTAMA TRIPTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.535.654.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'HIBER',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.549.064.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DIMETRIK DISAIN INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.585.379.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WHISNU RIZKY PRATAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.725.433.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'R4DIT 184 JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.778.973.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'NAGA MAS BUANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.890.847.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WAHANA WAHID PERKASA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'90.935.855.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MANDHARA ADHI WISESA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'91.361.009.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SETIA MANDIRI CO',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'91.469.732.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SURYA PUTRA PERDANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'91.605.575.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DAILY',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'91.917.259.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SAPTA PUTRA WIJAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'91.963.107.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BANGUN JAYA BERKAH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'92.343.090.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WAN INDO KONSULTAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'92.467.243.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MARTADINAR GEMILANG SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'92.607.543.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA UTAMA ABDI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'92.773.142.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARUNIA JAYAABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'92.984.826.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BANGUN RIVA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.080.538.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MANDALA GEOTEKNIKA MANDIRI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.227.642.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MUMTAZ TOTAL KREASI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.361.194.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'KARYA WIJAYA MULYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.520.088.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEGA ARTHA ANANTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.547.574.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RH NIAGA BUANA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.559.595.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SODAMOLEK MATATEU SERAME',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.602.232.6-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PONDASI TIGA PUTRA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.690.368.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'PANORAMA LARAS PERSADA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.860.939.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARNASTA MEGA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'93.998.608.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BERKAH PUTRI PANGAIS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.140.619.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TRI SARAS UTAMA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.197.843.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'BANGUN ESTETIKA SEJAHTERA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.209.394.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DEANNOVA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.301.463.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAMA SHINTA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.352.567.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'JAYA RATIKA SARI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.373.229.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'RAI RAKA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.402.022.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'TIGA SEPULUH SEBELAS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.507.631.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'MEGA BRAJA WASKITA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.643.543.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ILI LESTARI INDONESIA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.754.008.4-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'AMANDA SATYA ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.788.825.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WISESA KARYA JAYA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'94.944.800.5-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GLOBAL MITRA SUKSES',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'95.079.909.8-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DWI KARYA JAVATRUSS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'95.474.892.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'DELTA KARYA SEJAHTERA PASUNDAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'96.032.326.9-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'CAHAYA PARAHYANGAN',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'96.110.365.2-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'WARNA MERAH PUTIH',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'96.641.887.3-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'ARIE PUTRA PAMUNGKAS',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'96.824.468.1-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'GEMILANG NUSA RAHARJA',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'99.044.624.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+bujkkontraktor::create([
+    'bujkkontraktorsub_id'=>1,
+    'asosiasimasjaki_id'=>1,
+    'user_id'=>1,
+    'namalengkap'=>'SILIWANGI MEKAR ABADI',
+    'alamat'=>'Kab. Bandung Barat, Jawa Barat',
+    'no_telepon'=>null,
+    'email'=>null,
+    'nomorindukberusaha'=>'99.076.318.7-xxx.xxx',
+    'pju'=>null,
+    'no_akte'=>null,
+    'tanggal'=>now(),
+    'nama_notaris'=>null,
+    'no_pengesahan'=>null,
+    'uploadberkas'=>null,
+]);
+
+
 
 bujkkonsultan::create([
     'bujkkonsultansub_id' => 1,
@@ -6408,13 +15207,13 @@ bujkkonsultan::create([
 ]);
 
 
-    asosiasimasjaki::create([
-    'namaasosiasi'   => 'Konsultan Baru  ', // Nama asosiasi
-    'alamat'         => 'Jl. Pemuda No. 10, KBB, Jawa Barat', // Alamat asosiasi
-    'notelepon'      => '081234567890', // Nomor telepon asosiasi
-    'pic'            => 'Budi Santoso', // Person In Charge
-    'jumlahanggota'  => '50', // Jumlah anggota
-]);
+//     asosiasimasjaki::create([
+//     'namaasosiasi'   => 'Konsultan Baru  ', // Nama asosiasi
+//     'alamat'         => 'Jl. Pemuda No. 10, KBB, Jawa Barat', // Alamat asosiasi
+//     'notelepon'      => '081234567890', // Nomor telepon asosiasi
+//     'pic'            => 'Budi Santoso', // Person In Charge
+//     'jumlahanggota'  => '50', // Jumlah anggota
+// ]);
 
 // JENJANG PENDIDIKAN
 jenjangpendidikan::create([
@@ -10959,7 +19758,243 @@ agendaskk::create([
     'updated_at' => Carbon::now(),
 ]);
 
+agendaskk::create([
+    'id' => 5,
+    'materipelatihanskk_id' => null,
+    'allskktenagakerjablora_id' => null,
+    'user_id' => 8,
+    'asosiasimasjaki_id' => 1,
+    'namakegiatan' => 'Pelatihan Tenaga Konstruksi Terampil di Desa Cipeundeuy Kecamatan Cipeundeuy',
+    'jabatankerja_id' => 76,
+    'penutupan' => '2025-11-25',
+    'waktupelaksanaan' => '2025-11-26',
+    'jumlahpeserta' => 30,
+    'lokasi' => 'Kawasan Kecamatan Cipeundeuy Kabupaten Bandung Barat',
+    'keterangan' => 'Pelatihan Jenjang 1 Tenaga Kerja Konstruksi',
+    'isiagenda' => 'Materi meliputi keselamatan kerja, manajemen proyek, dan teknik konstruksi dasar.',
+    'foto' => 'assets/icon/logotenagakerjakonstruksi.png',
+    'created_at' => Carbon::now(),
+    'updated_at' => Carbon::now(),
+]);
 
+agendaskk::create([
+    'id' => 6,
+    'materipelatihanskk_id' => null,
+    'allskktenagakerjablora_id' => null,
+    'user_id' => 8,
+    'asosiasimasjaki_id' => 1,
+    'namakegiatan' => 'Pelatihan Tenaga Konstruksi Terampil di Desa Cempakamekar Kecamatan Padalarang',
+    'jabatankerja_id' => 76,
+    'penutupan' => '2025-12-15',
+    'waktupelaksanaan' => '2025-12-16',
+    'jumlahpeserta' => 30,
+    'lokasi' => 'Desa Cempakamekar Kecamatan Padalarang Kabupaten Bandung Barat',
+    'keterangan' => 'Pelatihan Jenjang 1 Tenaga Kerja Konstruksi',
+    'isiagenda' => 'Materi meliputi keselamatan kerja, manajemen proyek, dan teknik konstruksi dasar.',
+    'foto' => 'assets/icon/logotenagakerjakonstruksi.png',
+    'created_at' => Carbon::now(),
+    'updated_at' => Carbon::now(),
+]);
+
+
+$dataPeserta = [
+    ['nama' => 'ASEP SAEPUDIN', 'nik' => '3217061204850001', 'tempat' => 'Bandung Barat', 'ttl' => '1985-04-12', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cisomang Barat RT 02 RW 04, Desa Cisomang Barat', 'hp' => '081223456701', 'email' => 'asep.saepudin85@gmail.com', 'lulus' => 2003, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'DADANG SUPRIATNA', 'nik' => '3217061807880002', 'tempat' => 'Cimahi', 'ttl' => '1988-07-18', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cikalong Wetan RT 01 RW 02, Desa Cikalong Wetan', 'hp' => '081321456702', 'email' => 'dadang.supriatna@gmail.com', 'lulus' => 2006, 'keterampilan' => 'BESI'],
+    ['nama' => 'UJANG HIDAYAT', 'nik' => '3217060511900003', 'tempat' => 'Bandung Barat', 'ttl' => '1990-11-05', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Babakan Cisomang RT 03 RW 05, Cisomang Barat', 'hp' => '085223456703', 'email' => 'ujang.hidayat90@gmail.com', 'lulus' => 2008, 'keterampilan' => 'KAYU'],
+    ['nama' => 'CECEP MULYANA', 'nik' => '3217062201860004', 'tempat' => 'Bandung', 'ttl' => '1986-01-22', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sukamaju RT 04 RW 01, Cikalong Wetan', 'hp' => '082123456704', 'email' => 'cecep.mulyana@gmail.com', 'lulus' => 2004, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'DEDI KURNIAWAN', 'nik' => '3217060909890005', 'tempat' => 'Bandung Barat', 'ttl' => '1989-09-09', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Pasir Malang RT 02 RW 07, Cisomang Barat', 'hp' => '085723456705', 'email' => 'dedi.kurniawan89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'CAT'],
+    ['nama' => 'RUDI HERMAWAN', 'nik' => '3217061403920006', 'tempat' => 'Cimahi', 'ttl' => '1992-03-14', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cikalong RT 05 RW 03, Cikalong Wetan', 'hp' => '081223456706', 'email' => 'rudi.hermawan92@gmail.com', 'lulus' => 2010, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'TOTO SUGIARTO', 'nik' => '3217062706840007', 'tempat' => 'Bandung Barat', 'ttl' => '1984-06-27', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cibodas RT 01 RW 06, Cisomang Barat', 'hp' => '081394456707', 'email' => 'toto.sugiarto84@gmail.com', 'lulus' => 2002, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'WAWAN SETIAWAN', 'nik' => '3217060308910008', 'tempat' => 'Bandung', 'ttl' => '1991-08-03', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Karanganyar RT 03 RW 02, Cikalong Wetan', 'hp' => '085623456708', 'email' => 'wawan.setiawan91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'BESI'],
+    ['nama' => 'YADI SUPRIYADI', 'nik' => '3217061912870009', 'tempat' => 'Bandung Barat', 'ttl' => '1987-12-19', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Bojong RT 02 RW 08, Cisomang Barat', 'hp' => '082223456709', 'email' => 'yadi.supriyadi87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'HENDRA GUNAWAN', 'nik' => '3217061105930010', 'tempat' => 'Cimahi', 'ttl' => '1993-05-11', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Kebon Kalapa RT 04 RW 04, Cikalong Wetan', 'hp' => '081214456710', 'email' => 'hendra.gunawan93@gmail.com', 'lulus' => 2011, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'IWAN RIDWAN', 'nik' => '3217062502860011', 'tempat' => 'Bandung Barat', 'ttl' => '1986-02-25', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cihideung RT 01 RW 03, Cisomang Barat', 'hp' => '085323456711', 'email' => 'iwan.ridwan86@gmail.com', 'lulus' => 2004, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'JOKO SUSILO', 'nik' => '3217060710890012', 'tempat' => 'Garut', 'ttl' => '1989-10-07', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Mekarjaya RT 03 RW 01, Cikalong Wetan', 'hp' => '081823456712', 'email' => 'joko.susilo89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'KAYU'],
+    ['nama' => 'KOSASIH PERMANA', 'nik' => '3217061504850013', 'tempat' => 'Bandung Barat', 'ttl' => '1985-04-15', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Rancabali RT 02 RW 05, Cisomang Barat', 'hp' => '081223456713', 'email' => 'kosasih.permana@gmail.com', 'lulus' => 2003, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'LUKMAN HAKIM', 'nik' => '3217062908940014', 'tempat' => 'Bandung', 'ttl' => '1994-08-29', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Hegarmanah RT 05 RW 02, Cikalong Wetan', 'hp' => '085794456714', 'email' => 'lukman.hakim94@gmail.com', 'lulus' => 2012, 'keterampilan' => 'CAT'],
+    ['nama' => 'MAMAT RAHMAT', 'nik' => '3217060201830015', 'tempat' => 'Bandung Barat', 'ttl' => '1983-01-02', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cisomang Girang RT 01 RW 04, Cisomang Barat', 'hp' => '081323456715', 'email' => 'mamat.rahmat83@gmail.com', 'lulus' => 2001, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'NANA SURYANA', 'nik' => '3217061606880016', 'tempat' => 'Cimahi', 'ttl' => '1988-06-16', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Wetan Kidul RT 04 RW 06, Cikalong Wetan', 'hp' => '082114456716', 'email' => 'nana.suryana88@gmail.com', 'lulus' => 2006, 'keterampilan' => 'BESI'],
+    ['nama' => 'OPIK TAUFIK', 'nik' => '3217062111910017', 'tempat' => 'Bandung Barat', 'ttl' => '1991-11-21', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sirnagalih RT 02 RW 03, Cisomang Barat', 'hp' => '085223456717', 'email' => 'opik.taufik91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'PANDU WIJAYA', 'nik' => '3217060803950018', 'tempat' => 'Bandung', 'ttl' => '1995-03-08', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Panyindangan RT 03 RW 07, Cikalong Wetan', 'hp' => '087823456718', 'email' => 'pandu.wijaya95@gmail.com', 'lulus' => 2013, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'RAHMAT HIDAYAT', 'nik' => '3217061307870019', 'tempat' => 'Bandung Barat', 'ttl' => '1987-07-13', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Babakan Loa RT 01 RW 02, Cisomang Barat', 'hp' => '081294456719', 'email' => 'rahmat.hidayat87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'SAMSUL MAARIF', 'nik' => '3217062409900020', 'tempat' => 'Cianjur', 'ttl' => '1990-09-24', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Margajaya RT 02 RW 04, Cikalong Wetan', 'hp' => '085823456720', 'email' => 'samsul.maarif90@gmail.com', 'lulus' => 2008, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'TATANG RUSTANDI', 'nik' => '3217060412840021', 'tempat' => 'Bandung Barat', 'ttl' => '1984-12-04', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy RT 05 RW 01, Cisomang Barat', 'hp' => '081321456721', 'email' => 'tatang.rustandi84@gmail.com', 'lulus' => 2002, 'keterampilan' => 'KAYU'],
+    ['nama' => 'USEP SAEPULOH', 'nik' => '3217061702920022', 'tempat' => 'Bandung Barat', 'ttl' => '1992-02-17', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cikalong Tengah RT 03 RW 05, Cikalong Wetan', 'hp' => '082214456722', 'email' => 'usep.saepuloh92@gmail.com', 'lulus' => 2010, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'YOYO SUKARYO', 'nik' => '3217062805860023', 'tempat' => 'Bandung', 'ttl' => '1986-05-28', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Pasir Halang RT 01 RW 08, Cisomang Barat', 'hp' => '085694456723', 'email' => 'yoyo.sukaryo86@gmail.com', 'lulus' => 2004, 'keterampilan' => 'CAT'],
+    ['nama' => 'ZAENAL ABIDIN', 'nik' => '3217061010890024', 'tempat' => 'Cimahi', 'ttl' => '1989-10-10', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sukaresmi RT 04 RW 02, Cikalong Wetan', 'hp' => '081223456724', 'email' => 'zaenal.abidin89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'BESI'],
+    ['nama' => 'AGUS SALIM', 'nik' => '3217062308850025', 'tempat' => 'Bandung Barat', 'ttl' => '1985-08-23', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cikadu RT 02 RW 06, Cisomang Barat', 'hp' => '081394456725', 'email' => 'agus.salim85@gmail.com', 'lulus' => 2003, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'BUDI SANTOSO', 'nik' => '3217060604930026', 'tempat' => 'Bandung', 'ttl' => '1993-04-06', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cikalong Kulon RT 03 RW 03, Cikalong Wetan', 'hp' => '085314456726', 'email' => 'budi.santoso93@gmail.com', 'lulus' => 2011, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'CUCU SUMARNA', 'nik' => '3217061901880027', 'tempat' => 'Bandung Barat', 'ttl' => '1988-01-19', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Bojong Haleuang RT 01 RW 04, Cisomang Barat', 'hp' => '082123456727', 'email' => 'cucu.sumarna88@gmail.com', 'lulus' => 2006, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'DENI RAMDANI', 'nik' => '3217062611940028', 'tempat' => 'Cimahi', 'ttl' => '1994-11-26', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipadung RT 04 RW 01, Cikalong Wetan', 'hp' => '085723456728', 'email' => 'deni.ramdani94@gmail.com', 'lulus' => 2012, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'EKA PRASETYA', 'nik' => '3217060106910029', 'tempat' => 'Bandung Barat', 'ttl' => '1991-06-01', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Simpang RT 02 RW 07, Cisomang Barat', 'hp' => '081894456729', 'email' => 'eka.prasetya91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'FIRMANSYAH', 'nik' => '3217061509870030', 'tempat' => 'Bandung', 'ttl' => '1987-09-15', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Padasuka RT 03 RW 04, Cikalong Wetan', 'hp' => '081214456730', 'email' => 'firmansyah87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'BANGUNAN'],
+];
+
+foreach ($dataPeserta as $item) {
+    allskktenagakerjablora::create([
+        // === PATEN ===
+        'skkanda' => null,
+        'agendaskk_id' => 4,
+        'user_id' => 7,
+        'jenjangpendidikan_id' => 3,
+        'jabatankerja_id' => 76,
+        'namasekolah_id' => null,
+        'tahunpilihan_id' => 11,
+        'kecamatankbb_id' => 13,
+        'jenjang_id' => 1,
+
+        // === DATA ===
+        'namalengkap' => $item['nama'],
+        'nik' => $item['nik'],
+        'tempatlahir' => $item['tempat'],
+        'ttl' => $item['ttl'],
+        'jeniskelamin' => $item['jk'],
+        'alamat' => $item['alamat'],
+        'notelepon' => $item['hp'],
+        'email' => $item['email'],
+        'tahunlulus' => $item['lulus'],
+        'keterampilan' => $item['keterampilan'],
+
+        'uploadktp' => null,
+        'uploadfoto' => null,
+        'uploadijazah' => null,
+        'uploadpengalaman' => null,
+        'uploadkebenarandata' => null,
+        'uploadnpwp' => null,
+        'uploaddaftarriwayathidup' => null,
+
+        'namaasosiasi' => null,
+        'punyaskk' => null,
+        'punyasiki' => null,
+        'portalpupr' => null,
+        'siappatuh' => null,
+        'sertifikat' => null,
+        'catatanvalidasi' => null,
+
+        'verifikasipu' => null,
+        'verifikasilps' => false,
+        'verifikasihadirsertifikasi' => false,
+
+        'created_at' => Carbon::now(),
+        'updated_at' => Carbon::now(),
+        'deleted_at' => null,
+    ]);
+}
+
+
+$dataPeserta = [
+    ['nama' => 'ASEP SAEPUDIN', 'nik' => '3217061204850001', 'tempat' => 'Bandung Barat', 'ttl' => '1985-04-12', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy RT 01 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456701', 'email' => 'asep.saepudin85@gmail.com', 'lulus' => 2003, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'DADANG SUPRIATNA', 'nik' => '3217061807880002', 'tempat' => 'Cimahi', 'ttl' => '1988-07-18', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Babakan RT 02 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081321456702', 'email' => 'dadang.supriatna@gmail.com', 'lulus' => 2006, 'keterampilan' => 'BESI'],
+    ['nama' => 'UJANG HIDAYAT', 'nik' => '3217060511900003', 'tempat' => 'Bandung Barat', 'ttl' => '1990-11-05', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Bojong RT 03 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085223456703', 'email' => 'ujang.hidayat90@gmail.com', 'lulus' => 2008, 'keterampilan' => 'KAYU'],
+    ['nama' => 'CECEP MULYANA', 'nik' => '3217062201860004', 'tempat' => 'Bandung', 'ttl' => '1986-01-22', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sukamaju RT 01 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082123456704', 'email' => 'cecep.mulyana@gmail.com', 'lulus' => 2004, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'DEDI KURNIAWAN', 'nik' => '3217060909890005', 'tempat' => 'Bandung Barat', 'ttl' => '1989-09-09', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Pasir Malang RT 02 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085723456705', 'email' => 'dedi.kurniawan89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'CAT'],
+    ['nama' => 'RUDI HERMAWAN', 'nik' => '3217061403920006', 'tempat' => 'Cimahi', 'ttl' => '1992-03-14', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cibodas RT 04 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456706', 'email' => 'rudi.hermawan92@gmail.com', 'lulus' => 2010, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'TOTO SUGIARTO', 'nik' => '3217062706840007', 'tempat' => 'Bandung Barat', 'ttl' => '1984-06-27', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sirnagalih RT 01 RW 04, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081394456707', 'email' => 'toto.sugiarto84@gmail.com', 'lulus' => 2002, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'WAWAN SETIAWAN', 'nik' => '3217060308910008', 'tempat' => 'Bandung', 'ttl' => '1991-08-03', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Karanganyar RT 03 RW 04, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085623456708', 'email' => 'wawan.setiawan91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'BESI'],
+    ['nama' => 'YADI SUPRIYADI', 'nik' => '3217061912870009', 'tempat' => 'Bandung Barat', 'ttl' => '1987-12-19', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Kebon Kalapa RT 02 RW 05, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082223456709', 'email' => 'yadi.supriyadi87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'HENDRA GUNAWAN', 'nik' => '3217061105930010', 'tempat' => 'Cimahi', 'ttl' => '1993-05-11', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Mekarjaya RT 04 RW 05, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081214456710', 'email' => 'hendra.gunawan93@gmail.com', 'lulus' => 2011, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'IWAN RIDWAN', 'nik' => '3217062502860011', 'tempat' => 'Bandung Barat', 'ttl' => '1986-02-25', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Rancabali RT 01 RW 06, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085323456711', 'email' => 'iwan.ridwan86@gmail.com', 'lulus' => 2004, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'JOKO SUSILO', 'nik' => '3217060710890012', 'tempat' => 'Garut', 'ttl' => '1989-10-07', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Hegarmanah RT 03 RW 06, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081823456712', 'email' => 'joko.susilo89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'KAYU'],
+    ['nama' => 'KOSASIH PERMANA', 'nik' => '3217061504850013', 'tempat' => 'Bandung Barat', 'ttl' => '1985-04-15', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Margajaya RT 02 RW 07, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456713', 'email' => 'kosasih.permana@gmail.com', 'lulus' => 2003, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'LUKMAN HAKIM', 'nik' => '3217062908940014', 'tempat' => 'Bandung', 'ttl' => '1994-08-29', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Panyindangan RT 05 RW 07, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085794456714', 'email' => 'lukman.hakim94@gmail.com', 'lulus' => 2012, 'keterampilan' => 'CAT'],
+    ['nama' => 'MAMAT RAHMAT', 'nik' => '3217060201830015', 'tempat' => 'Bandung Barat', 'ttl' => '1983-01-02', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Babakan Loa RT 01 RW 08, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081323456715', 'email' => 'mamat.rahmat83@gmail.com', 'lulus' => 2001, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'NANA SURYANA', 'nik' => '3217061606880016', 'tempat' => 'Cimahi', 'ttl' => '1988-06-16', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cikadu RT 04 RW 08, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082114456716', 'email' => 'nana.suryana88@gmail.com', 'lulus' => 2006, 'keterampilan' => 'BESI'],
+    ['nama' => 'OPIK TAUFIK', 'nik' => '3217062111910017', 'tempat' => 'Bandung Barat', 'ttl' => '1991-11-21', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Pasir Halang RT 02 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085223456717', 'email' => 'opik.taufik91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'PANDU WIJAYA', 'nik' => '3217060803950018', 'tempat' => 'Bandung', 'ttl' => '1995-03-08', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Simpang RT 03 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '087823456718', 'email' => 'pandu.wijaya95@gmail.com', 'lulus' => 2013, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'RAHMAT HIDAYAT', 'nik' => '3217061307870019', 'tempat' => 'Bandung Barat', 'ttl' => '1987-07-13', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Padasuka RT 01 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081294456719', 'email' => 'rahmat.hidayat87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'SAMSUL MAARIF', 'nik' => '3217062409900020', 'tempat' => 'Cianjur', 'ttl' => '1990-09-24', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipadung RT 02 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085823456720', 'email' => 'samsul.maarif90@gmail.com', 'lulus' => 2008, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'TATANG RUSTANDI', 'nik' => '3217060412840021', 'tempat' => 'Bandung Barat', 'ttl' => '1984-12-04', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sukaresmi RT 05 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081321456721', 'email' => 'tatang.rustandi84@gmail.com', 'lulus' => 2002, 'keterampilan' => 'KAYU'],
+    ['nama' => 'USEP SAEPULOH', 'nik' => '3217061702920022', 'tempat' => 'Bandung Barat', 'ttl' => '1992-02-17', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Bojong Haleuang RT 03 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082214456722', 'email' => 'usep.saepuloh92@gmail.com', 'lulus' => 2010, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'YOYO SUKARYO', 'nik' => '3217062805860023', 'tempat' => 'Bandung', 'ttl' => '1986-05-28', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy Girang RT 01 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085694456723', 'email' => 'yoyo.sukaryo86@gmail.com', 'lulus' => 2004, 'keterampilan' => 'CAT'],
+    ['nama' => 'ZAENAL ABIDIN', 'nik' => '3217061010890024', 'tempat' => 'Cimahi', 'ttl' => '1989-10-10', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy Kulon RT 04 RW 04, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456724', 'email' => 'zaenal.abidin89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'BESI'],
+    ['nama' => 'AGUS SALIM', 'nik' => '3217062308850025', 'tempat' => 'Bandung Barat', 'ttl' => '1985-08-23', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy Tengah RT 02 RW 04, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081394456725', 'email' => 'agus.salim85@gmail.com', 'lulus' => 2003, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'BUDI SANTOSO', 'nik' => '3217060604930026', 'tempat' => 'Bandung', 'ttl' => '1993-04-06', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Babakan Jati RT 03 RW 05, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085314456726', 'email' => 'budi.santoso93@gmail.com', 'lulus' => 2011, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'CUCU SUMARNA', 'nik' => '3217061901880027', 'tempat' => 'Bandung Barat', 'ttl' => '1988-01-19', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cihideung RT 01 RW 05, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082123456727', 'email' => 'cucu.sumarna88@gmail.com', 'lulus' => 2006, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'DENI RAMDANI', 'nik' => '3217062611940028', 'tempat' => 'Cimahi', 'ttl' => '1994-11-26', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Pasir Wangi RT 04 RW 06, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085723456728', 'email' => 'deni.ramdani94@gmail.com', 'lulus' => 2012, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'EKA PRASETYA', 'nik' => '3217060106910029', 'tempat' => 'Bandung Barat', 'ttl' => '1991-06-01', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Mekarsari RT 02 RW 06, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081894456729', 'email' => 'eka.prasetya91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'FIRMANSYAH', 'nik' => '3217061509870030', 'tempat' => 'Bandung', 'ttl' => '1987-09-15', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Purabaya RT 03 RW 07, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081214456730', 'email' => 'firmansyah87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'GALIH PRATAMA', 'nik' => '3217060402920031', 'tempat' => 'Bandung Barat', 'ttl' => '1992-02-04', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy RT 02 RW 07, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456731', 'email' => 'galih.pratama92@gmail.com', 'lulus' => 2010, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'HERI KUSNANDAR', 'nik' => '3217061905860032', 'tempat' => 'Cimahi', 'ttl' => '1986-05-19', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Babakan RT 01 RW 08, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081321456732', 'email' => 'heri.kusnandar86@gmail.com', 'lulus' => 2004, 'keterampilan' => 'BESI'],
+    ['nama' => 'IMAM FAUZI', 'nik' => '3217061108900033', 'tempat' => 'Bandung Barat', 'ttl' => '1990-08-11', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Bojong RT 03 RW 08, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085223456733', 'email' => 'imam.fauzi90@gmail.com', 'lulus' => 2008, 'keterampilan' => 'KAYU'],
+    ['nama' => 'JAJANG NURJAMAN', 'nik' => '3217062311840034', 'tempat' => 'Bandung', 'ttl' => '1984-11-23', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sukamaju RT 02 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082123456734', 'email' => 'jajang.nurjaman84@gmail.com', 'lulus' => 2002, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'KURNIAWAN DWI', 'nik' => '3217060703930035', 'tempat' => 'Bandung Barat', 'ttl' => '1993-03-07', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Pasir Malang RT 04 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085723456735', 'email' => 'kurniawan.dwi93@gmail.com', 'lulus' => 2011, 'keterampilan' => 'CAT'],
+    ['nama' => 'MAMAN SURATMAN', 'nik' => '3217061407850036', 'tempat' => 'Cimahi', 'ttl' => '1985-07-14', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cibodas RT 01 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456736', 'email' => 'maman.suratman85@gmail.com', 'lulus' => 2003, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'NANANG KOSIM', 'nik' => '3217062809870037', 'tempat' => 'Bandung Barat', 'ttl' => '1987-09-28', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sirnagalih RT 03 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081394456737', 'email' => 'nanang.kosim87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'ODANG SUHERMAN', 'nik' => '3217060901890038', 'tempat' => 'Bandung', 'ttl' => '1989-01-09', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Karanganyar RT 02 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085623456738', 'email' => 'odang.suherman89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'BESI'],
+    ['nama' => 'PEPEN SUPENDI', 'nik' => '3217061604910039', 'tempat' => 'Bandung Barat', 'ttl' => '1991-04-16', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Kebon Kalapa RT 04 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082223456739', 'email' => 'pepen.supendi91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'RIDWAN KAMILUDIN', 'nik' => '3217062206940040', 'tempat' => 'Cimahi', 'ttl' => '1994-06-22', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Mekarjaya RT 01 RW 04, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081214456740', 'email' => 'ridwan.kamiludin94@gmail.com', 'lulus' => 2012, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'SAEPUL ANWAR', 'nik' => '3217060310880041', 'tempat' => 'Bandung Barat', 'ttl' => '1988-10-03', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Rancabali RT 03 RW 04, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085323456741', 'email' => 'saepul.anwar88@gmail.com', 'lulus' => 2006, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'TAUFIK HIDAYATULLOH', 'nik' => '3217061712900042', 'tempat' => 'Garut', 'ttl' => '1990-12-17', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Hegarmanah RT 02 RW 05, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081823456742', 'email' => 'taufik.h90@gmail.com', 'lulus' => 2008, 'keterampilan' => 'KAYU'],
+    ['nama' => 'UUN KURNIA', 'nik' => '3217062503850043', 'tempat' => 'Bandung Barat', 'ttl' => '1985-03-25', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Margajaya RT 05 RW 05, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456743', 'email' => 'uun.kurnia85@gmail.com', 'lulus' => 2003, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'VICKY RAMADHAN', 'nik' => '3217060807950044', 'tempat' => 'Bandung', 'ttl' => '1995-07-08', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Panyindangan RT 01 RW 06, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085794456744', 'email' => 'vicky.ramadhan95@gmail.com', 'lulus' => 2013, 'keterampilan' => 'CAT'],
+    ['nama' => 'WILDAN NUGRAHA', 'nik' => '3217061209920045', 'tempat' => 'Bandung Barat', 'ttl' => '1992-09-12', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Babakan Loa RT 04 RW 06, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081323456745', 'email' => 'wildan.nugraha92@gmail.com', 'lulus' => 2010, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'YANA SURYANA', 'nik' => '3217062911860046', 'tempat' => 'Cimahi', 'ttl' => '1986-11-29', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cikadu RT 02 RW 07, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082114456746', 'email' => 'yana.suryana86@gmail.com', 'lulus' => 2004, 'keterampilan' => 'BESI'],
+    ['nama' => 'ZULKARNAEN', 'nik' => '3217060602890047', 'tempat' => 'Bandung Barat', 'ttl' => '1989-02-06', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Pasir Halang RT 03 RW 07, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085223456747', 'email' => 'zulkarnaen89@gmail.com', 'lulus' => 2007, 'keterampilan' => 'KERAMIK'],
+    ['nama' => 'ANDRIYANSYAH', 'nik' => '3217061305930048', 'tempat' => 'Bandung', 'ttl' => '1993-05-13', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Simpang RT 01 RW 08, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '087823456748', 'email' => 'andriyansyah93@gmail.com', 'lulus' => 2011, 'keterampilan' => 'LISTRIK'],
+    ['nama' => 'BAMBANG SUTEJO', 'nik' => '3217062108840049', 'tempat' => 'Bandung Barat', 'ttl' => '1984-08-21', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Padasuka RT 04 RW 08, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081294456749', 'email' => 'bambang.sutejo84@gmail.com', 'lulus' => 2002, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'CHANDRA WIJAYA', 'nik' => '3217060510910050', 'tempat' => 'Cianjur', 'ttl' => '1991-10-05', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipadung RT 02 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085823456750', 'email' => 'chandra.wijaya91@gmail.com', 'lulus' => 2009, 'keterampilan' => 'PLUMBING'],
+    ['nama' => 'DICKY ARDIANSYAH', 'nik' => '3217061801870051', 'tempat' => 'Bandung Barat', 'ttl' => '1987-01-18', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Sukaresmi RT 03 RW 01, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081321456751', 'email' => 'dicky.ardiansyah87@gmail.com', 'lulus' => 2005, 'keterampilan' => 'KAYU'],
+    ['nama' => 'ERWIN SYAHPUTRA', 'nik' => '3217062604920052', 'tempat' => 'Bandung Barat', 'ttl' => '1992-04-26', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Bojong Haleuang RT 01 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '082214456752', 'email' => 'erwin.syahputra92@gmail.com', 'lulus' => 2010, 'keterampilan' => 'BANGUNAN'],
+    ['nama' => 'FAJAR SIDIK', 'nik' => '3217061006880053', 'tempat' => 'Bandung', 'ttl' => '1988-06-10', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy Girang RT 04 RW 02, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '085694456753', 'email' => 'fajar.sidik88@gmail.com', 'lulus' => 2006, 'keterampilan' => 'CAT'],
+    ['nama' => 'GUGUN GUNAWAN', 'nik' => '3217062408900054', 'tempat' => 'Cimahi', 'ttl' => '1990-08-24', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy Kulon RT 02 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081223456754', 'email' => 'gugun.gunawan90@gmail.com', 'lulus' => 2008, 'keterampilan' => 'BESI'],
+    ['nama' => 'HENDRIK SAPUTRA', 'nik' => '3217060212860055', 'tempat' => 'Bandung Barat', 'ttl' => '1986-12-02', 'jk' => 'Laki-laki', 'alamat' => 'Kp. Cipeundeuy Tengah RT 03 RW 03, Desa Cipeundeuy, Kecamatan Cipeundeuy', 'hp' => '081394456755', 'email' => 'hendrik.saputra86@gmail.com', 'lulus' => 2004, 'keterampilan' => 'BANGUNAN'],
+];
+
+foreach ($dataPeserta as $item) {
+    allskktenagakerjablora::create([
+        // === PATEN ===
+        'skkanda' => null,
+        'agendaskk_id' => 5,
+        'user_id' => 7,
+        'jenjangpendidikan_id' => 3,
+        'jabatankerja_id' => 76,
+        'namasekolah_id' => null,
+        'tahunpilihan_id' => 12,
+        'kecamatankbb_id' => 9,
+        'jenjang_id' => 1,
+
+        // === DATA ===
+        'namalengkap' => $item['nama'],
+        'nik' => $item['nik'],
+        'tempatlahir' => $item['tempat'],
+        'ttl' => $item['ttl'],
+        'jeniskelamin' => $item['jk'],
+        'alamat' => $item['alamat'],
+        'notelepon' => $item['hp'],
+        'email' => $item['email'],
+        'tahunlulus' => $item['lulus'],
+        'keterampilan' => $item['keterampilan'],
+
+        'uploadktp' => null,
+        'uploadfoto' => null,
+        'uploadijazah' => null,
+        'uploadpengalaman' => null,
+        'uploadkebenarandata' => null,
+        'uploadnpwp' => null,
+        'uploaddaftarriwayathidup' => null,
+
+        'namaasosiasi' => null,
+        'punyaskk' => null,
+        'punyasiki' => null,
+        'portalpupr' => null,
+        'siappatuh' => null,
+        'sertifikat' => null,
+        'catatanvalidasi' => null,
+
+        'verifikasipu' => null,
+        'verifikasilps' => false,
+        'verifikasihadirsertifikasi' => false,
+
+        'created_at' => Carbon::now(),
+        'updated_at' => Carbon::now(),
+        'deleted_at' => null,
+    ]);
+}
+
+
+
+
+// DAFTAR TKK TENAGA KERJA KONSTRUKSI 
 kecamatankbb::create([
     'id' => 1,
     'kecamatankbb' => 'Ngamprah',
@@ -11642,202 +20677,10809 @@ sumberdana::create([
 
 
 // ------------
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 5,
-    'paketstatuspekerjaan_id' => 2,
-    'sumberdana_id' => 1,
-    'tahunpilihan_id' => 11,
-    'user_id' => 11,
-    'bulanrekap_id' => 1,
-    'namapekerjaan' => 'Pembangunan Drainase Lingkungan Kabupaten Bandung Barat',
-    'cvptpenyedia' => 'PT Maju Jaya KBB',
-    'nib' => '8123456789012',
-    'nilaikontrak' => 450000000.00,
-    'jeniskontrak' => 'Harga Satuan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Januari',
-    'bulanselesai' => 'Maret',
-    'progress' => 100
-]);
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 5,
-    'paketstatuspekerjaan_id' => 2,
-    'sumberdana_id' => 1,
-    'tahunpilihan_id' => 11,
-    'user_id' => 11,
-    'bulanrekap_id' => 1,
-    'namapekerjaan' => 'Pembangunan Drainase Lingkungan Kabupaten Bandung Barat',
-    'cvptpenyedia' => 'PT Maju Jaya KBB',
-    'nib' => '8123456789012',
-    'nilaikontrak' => 450000000.00,
-    'jeniskontrak' => 'Harga Satuan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Januari',
-    'bulanselesai' => 'Maret',
-    'progress' => 100
-]);
+// PAKET PEKERJAAN KABUPATEN BANDUNG BARAT 2026
 
 paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 12,
-    'paketstatuspekerjaan_id' => 3,
-    'sumberdana_id' => 2,
-    'tahunpilihan_id' => 11,
-    'user_id' => 12,
-    'bulanrekap_id' => 2,
-    'namapekerjaan' => 'Rehabilitasi Gedung Kantor Kecamatan Lembang',
-    'cvptpenyedia' => 'CV Karya Barokah',
-    'nib' => '7123456789012',
-    'nilaikontrak' => 875000000.00,
-    'jeniskontrak' => 'Harga Borongan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Februari',
-    'bulanselesai' => 'April',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 7,
-    'paketstatuspekerjaan_id' => 1,
-    'sumberdana_id' => 3,
-    'tahunpilihan_id' => 11,
-    'user_id' => 13,
-    'bulanrekap_id' => 3,
-    'namapekerjaan' => 'Peningkatan Jalan Cisarua – Parongpong',
-    'cvptpenyedia' => 'PT Konstruksi Prima',
-    'nib' => '6234567890123',
-    'nilaikontrak' => 1250000000.00,
-    'jeniskontrak' => 'Harga Satuan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Maret',
-    'bulanselesai' => 'Juli',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 16,
-    'paketstatuspekerjaan_id' => 4,
-    'sumberdana_id' => 2,
-    'tahunpilihan_id' => 11,
-    'user_id' => 14,
-    'bulanrekap_id' => 4,
-    'namapekerjaan' => 'Pengadaan Sarana Air Bersih Kabupaten Bandung Barat',
-    'cvptpenyedia' => 'CV Tirta Mandiri',
-    'nib' => '5345678901234',
-    'nilaikontrak' => 380000000.00,
-    'jeniskontrak' => 'Harga Borongan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'April',
-    'bulanselesai' => 'Juni',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 20,
-    'paketstatuspekerjaan_id' => 2,
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
     'sumberdana_id' => 4,
-    'tahunpilihan_id' => 11,
-    'user_id' => 15,
-    'bulanrekap_id' => 5,
-    'namapekerjaan' => 'Pemeliharaan Rutin Irigasi Pertanian Ngamprah',
-    'cvptpenyedia' => 'PT Agro Karya',
-    'nib' => '4456789012345',
-    'nilaikontrak' => 220000000.00,
-    'jeniskontrak' => 'Harga Satuan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Mei',
-    'bulanselesai' => 'Juni',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 3,
-    'paketstatuspekerjaan_id' => 1,
-    'sumberdana_id' => 1,
-    'tahunpilihan_id' => 11,
-    'user_id' => 16,
-    'bulanrekap_id' => 6,
-    'namapekerjaan' => 'Pembangunan Jembatan Desa Sukajaya',
-    'cvptpenyedia' => 'CV Mitra Konstruksi',
-    'nib' => '3567890123456',
-    'nilaikontrak' => 980000000.00,
-    'jeniskontrak' => 'Harga Borongan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Juni',
-    'bulanselesai' => 'September',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 9,
-    'paketstatuspekerjaan_id' => 3,
-    'sumberdana_id' => 3,
-    'tahunpilihan_id' => 11,
-    'user_id' => 17,
-    'bulanrekap_id' => 7,
-    'namapekerjaan' => 'Pembangunan TPS3R Kecamatan Padalarang',
-    'cvptpenyedia' => 'PT Bersih Mandiri',
-    'nib' => '2678901234567',
-    'nilaikontrak' => 540000000.00,
-    'jeniskontrak' => 'Harga Satuan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Juli',
-    'bulanselesai' => 'Oktober',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 11,
-    'paketstatuspekerjaan_id' => 2,
-    'sumberdana_id' => 1,
-    'tahunpilihan_id' => 11,
-    'user_id' => 18,
-    'bulanrekap_id' => 8,
-    'namapekerjaan' => 'Rehabilitasi Sekolah Dasar Negeri di Batujajar',
-    'cvptpenyedia' => 'CV Pendidikan Jaya',
-    'nib' => '1789012345678',
-    'nilaikontrak' => 760000000.00,
-    'jeniskontrak' => 'Harga Borongan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'Agustus',
-    'bulanselesai' => 'November',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 22,
-    'paketstatuspekerjaan_id' => 4,
-    'sumberdana_id' => 2,
-    'tahunpilihan_id' => 11,
-    'user_id' => 19,
-    'bulanrekap_id' => 9,
-    'namapekerjaan' => 'Pemasangan PJU Jalan Utama Kabupaten Bandung Barat',
-    'cvptpenyedia' => 'PT Cahaya Nusantara',
-    'nib' => '0890123456789',
-    'nilaikontrak' => 630000000.00,
-    'jeniskontrak' => 'Harga Satuan',
-    'karakteristikkontrak' => 'Tahun Tunggal',
-    'bulanmulai' => 'September',
-    'bulanselesai' => 'Desember',
-    'progress' => 100
-]);
-
-paketpekerjaanmasjaki::create([
-    'profiljenispekerjaan_id' => 14,
-    'paketstatuspekerjaan_id' => 1,
-    'sumberdana_id' => 4,
-    'tahunpilihan_id' => 11,
+    'tahunpilihan_id' => 12,
     'user_id' => 20,
     'bulanrekap_id' => 10,
-    'namapekerjaan' => 'Penataan Kawasan Wisata Curug Cimahi',
-    'cvptpenyedia' => 'CV Pesona Alam',
-    'nib' => '1901234567890',
-    'nilaikontrak' => 1450000000.00,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Cipangeran 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
     'jeniskontrak' => 'Harga Borongan',
     'karakteristikkontrak' => 'Tahun Tunggal',
     'bulanmulai' => 'Oktober',
     'bulanselesai' => 'Desember',
     'progress' => 100
 ]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Jagawaluh 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. KUTALUHUR RW.08',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4400000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Besar-Alat Besar Darat-Alat Besar Darat Lainnya',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 30000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2130000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA GUNUNG HALU KECAMATAN GUNUNGHALU',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 87946000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM KP. BOJONG DESA CIPADA KECAMATAN CISRUA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70964422.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cikaramat - Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3220000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1775000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA CIHAMPELAS KEC. CIHAMPELAS',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM MADRASAH ULFATUL MUTABARRIKIIN KP. LEGOK PULUS RT. 02 RW. 04 DESA SADANGMEKAR KECAMATAN CISARUA kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2840000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rekonstruksi Jalan 5',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Rongga',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. BOJONG SUREN RW.09 DESA TAGOGAPU KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'BU SPAM 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jembatan Cikande',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rehabilitasi Jembatan Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Saluran Drainase Desa Buninagara Kecamatan Sindangkerta',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Indeks Kepuasan Masyarakat DPUTR T.A. 2026 Semester II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 69119000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTANSI PENGAWASAN DRAINASE 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50547500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Tagihan Listrik',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 12211200.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Saluran Irigasi Cijengkol',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 130046721.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2550000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Rongga - Cipari',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Revitalisasi Mesjid Agung Ash-Shiddiq Kab. Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1471182600.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 3',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Sewa Bangunan Gedung Tempat Pertemuan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pendataan Bangunan Ber-PBG di Kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1028250000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.22',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perencanaan Pembangunan Sarana MCK Wilayah 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 34547000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'kajian Dampak Perubahan pola pemanfaatan Ruang di sekitar Wilayah perkotaan Padalarang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Gedung SKPD B',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 160000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Tanggul Saluran Cilame/Cibatu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 95000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Penataan Interior Dinas Pekerjaan Umum Dan Tata Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 145016000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3195000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Jasa Iklan/Reklame, Film, dan Pemotretan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 150000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pekerjaan Pemeliharaan Rutin Jalan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2840000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN SEPAK BOLA RANCAPANGGUNG RW.008',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN KARYAMUKTI',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pendampingan Penetapan Perkada Sanksi Administratif',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 52101000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7100000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN BABAKAN LOA RW.08',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 8284500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM CIKAWATI RW. 06 DESA PAKUHAJI KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 96000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASI JALAN DALAM KOTA LEMBANG (GANG MINATU RW.01)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. KUTALUHUR RW.07',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4088000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Besar-Alat Besar Darat-Grader',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Tanggul di Kali Cimareme',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Barlak-Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 18376700.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Drainase di Rw.15 Desa Padalarang Kecamatan Padalarang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 65000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Cijenuk',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 186428916.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT Kp. Cikupa RW 23 Desa Sukamanah Rongga',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 9000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rekonstruksi Jalan 3',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan MCK Desa Ciptaharja Kecamatan Cipatat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Lembur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2790000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Beban Sewa Excavator - Pemeliharaan Jaringan Irigasi Dengan Excavator',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 163775000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 11360000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perbaikan Jembatan di Kp. Babakan Tugu RW 24/Desa Sukamanah Rongga',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. KEPUH RW.10',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Gununghalu - Datarpuspa (Lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Modal Peralatan Jaringan - Belanja Pengadaan Penunjang Kantor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7487900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2130000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Bahan Cetak Lainnya',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3700000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASE JALAN CIKAWARI RW.09',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 270000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Sewa Bangunan Gudang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 6035000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 21300000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'pemeliharaan Rutin Jembatan Cikande 3',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA WANGUNJAYA KEC. CIKALONGWETAN',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cibudah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA MEKARWANGI KEC. SINDANGKERTA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Revitalisasi Mesjid Agung Ash-Shiddiq Kab. Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 190500000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTASI PENGAWASAN SPAM I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 99259000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Cipatat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4970000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi di Wilayah I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 161160000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 8520000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 7',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PERENCANAAN DRAINASE WILAYAH 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 9000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 12070000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Sewa Bangunan Gedung Tempat Pertemuan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN CIKOLE RW.14',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Langensari - Medu - Dago',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Saluran Drainase lingkungan kp. Cimalik rt 04 rw 03 desa karanganyar Kecamatan Cililin',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan DED TPS',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 289995000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Sewa Aset Tidak Berwujud-Lisensi dan Franchise',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 23008890.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Rancapanggung - Cikadu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1800000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Bah Taid',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jl.H.Gofur - Cibatu (Lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.06',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN DRAINASE KP. CURUGAGUNG RT. 02 RW. 02 DESA SUKATANI KEC. NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 150000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Konsultansi Pendampingan Persetujuan Substansi Rencana Detail Tata Ruang WP Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cukang Batu 4',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan SOP/Pedoman Penyelenggaraan Pelatihan Tenaga Kerja Konstruksi Terampil Kab. Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 31341000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4865000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembaharuan IKSI Daerah Irigasi Rajamandala',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 68264000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Angkutan-Alat Angkutan Darat Bermotor-Kendaraan Bermotor Beroda Dua',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 9600000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2130000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultasi Sinkronisasi Program Pemanfaatan Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75534000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASRANA (SPAM)RW.16 DESA LAKSANA MEKAR KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 90000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Modal Peralatan Studio Pemetaan/Peralatan Ukur Tanah - Belanja Pengadaan GPS Geodetik',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 196894000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Based Line dan IKSI Daerah Irigasi Cipinang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASE JL.CIKAKAK - LEUWINUTUG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 3',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jembatan Cikawaron ( Jl. Cipeundeuy - Cisauheun )',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan MCK Kp. Babakan Mekar RT 01 RW 10 Desa Wangunjaya Kecamatan Cikalongwetan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 80000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Jasa Pendampingan Penetapan Perkada RDTR',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 80034000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Cikalong Wetan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASANA (SPAM) RW.06 DESA CIMERANG KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 90000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10080000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Konsultansi Pendampingan Persetujuan Substansi Rencana Detail Tata Ruang WP Cikalongwetan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT Jalan Ciririp-Bangsaya-Buninagara (bts.ciwidey)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Pembangunan TPT Gedung RSUD Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 149254600.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Padalarang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Celak - Sodong',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Sewa Bangunan Gedung Tempat Pertemuan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Cimenteng III',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 176506350.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.21',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 13680000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Sosialisasi Kegiatan Air Limbah Domestik',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 35000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Ngamprah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7100000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. CIPADANG MANAH RW.16',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 8520000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 8',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pembangunan Sarana MCK Wilayah 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 18914000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Penggandaan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 30000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2700000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASE JALAN TANIMULYA RT.08 RW.19',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.12',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Paiyat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 118851800.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Pasir Kuntul',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 166721370.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Bahan-Bahan Bangunan dan Konstruksi - Belanja Pengadaan Cat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2570000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Alat Listrik',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2947500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan H. Gofur - Cibatu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pembangunan Sarana MCK Wilayah 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 31633500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 4',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Instrumen Pengendalian Pemanfaatan Ruang di Sekitar Daerah Aliran Sungai',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Purabaya-Gantungan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN KP. BONCERET RW.010',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RW.18 DESA BOJONGKONENG KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN TPS3R DESA CILILIN KECAMATAN CILILIN',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 66000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Lembur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2325000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RW.20 DESA CAMPAKAMEKAR KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DED Longsoran dan Perbaikan Badan Jalan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 9',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Revitalisasi Mesjid Agung Ash-Shiddiq Kab. Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 107237400.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cibeber',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Gununghalu - Datarpuspa',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 19880000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehab Jalan (beton) dan Gorong-gorong Jalan Celak-Gununghalu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 9940000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perbaikan Jembatan Kp. Pamipiran Buninagara Kec. Sindangkerta',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. CIHARASHAS RT.05/04 DESA MARGAJAYA KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.14',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4198000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Gedung Inspektorat Daerah Kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 502384000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jembatan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Leuwi Gugur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 186416408.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan berkala Jembatan Cilanang 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. KERTAJAYA RT.01/RW.13 DESA KERTAJAYA KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Leuwi Gobang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.03',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 11360000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Rencana Detail Tata Ruang Wilayah Perencanaan Ngamprah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 669048000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian standar kinerja kawasan perdagangan dan jasa',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 98307000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Cipeulem - Ciminyak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 250000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP.CIDADAP RW.12',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Pendampingan Bantuan Teknis Penyusunan Rencana Detail Tata Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 103425000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perencanaan Feasibility Study Untuk Permasalahan Banjir Underpass Padalarang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cililin',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Cibatu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cedok',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 17750000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Alat/Bahan untuk Kegiatan Kantor Lainnya - Belanja Peralatan Lapangan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 72440000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Indeks Kepuasan Masyarakat DPUTR T.A. 2026 Semester I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 69119000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. PURABAYA RW.05 DESA JAYAMEKAR KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Cikondang II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 161727766.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PENGASPALAN JALAN KP. CUHCUR RT.01/20',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pekerjaan Pemeliharaan Jaringan Irigasi Paket I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 71331500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 9230000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Gedung SKPD D',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 60000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Halaman Kodim',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 12000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTANSI PERENCANAAN SPAM I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 98527000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rehabilitasi Jembatan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 30400000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 5',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Cipongkor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. NGAMPRAH LANDEUH RW.01',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembaharuan Indeks Kondisi Sistem Irigasi di Kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANAN (SPAM) RT.02 RW.25 DESA CILAME KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RW.25 DESA CILAME KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Lembur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1860000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.20',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pendataan Pemanfaatan Ruang pada Kecamatan Cipatat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cijenuk',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penggandaan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 967000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Sasak Bubur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5680000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.24',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Jamuan Tamu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 6248000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Cirendeu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 171465800.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Jagawaluh',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 175578410.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Updating Aset Jaringan Irigasi di Kabupaten Bandung Barat Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RW.10 DESA LAKSANAMEKAR KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 90000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RW.13 NEGLASARI DESA TAGOGAPU KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 45000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Konsultansi Pendataan dan Verifikasi Kawasan Pertanian Pangan Berkelanjutan dan Lahan Baku Sawah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97305000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Tata Guna Lahan di Kecamatan Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RW.08 DESA CILAME KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7569000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Updating Aset Jaringan Irigasi di Kabupaten Bandung Barat Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Boscha - Wangun Sari',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Maribaya - Puncak Eurad',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rekonstruksi Jalan 7',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Komputer-Peralatan Komputer-Peralatan Komputer Lainnya',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10670000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Bahan-Bahan Bangunan dan Konstruksi - Belanja Pengadaan Karung',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 197200000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 9000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Batujajar - Taman Makam Pahlawan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 8520000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT Jalan Tanjungwangi-Kidangpananjung-Mukapayung',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7926000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN CIKOLE RW.08',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 793000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN TPS3R DESA WANGUNHARJA KECAMATAN LEMBANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 66000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan H.Gofur - Pakuhaji ( Lanjutan )',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7100000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Cikondang I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 184030900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1920000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kp. Selaawi Rw 013, Desa Wangunsari, Kecamatan Sindangkerta (Daerah Irigasi Kiararambay)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 185000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perencanaan Pekerjaan Pemeliharaan Rutin Jalan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. TANJAKAN RW.01',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Gunung Bentang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 80000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4047000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 4',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'REHAB JALAN SOMAWINATA RW.01, 02, 07 DAN 17',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RT.02 RW.16 DESA TAGOGAPU KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pekerjaan Konstruksi Pembangunan Tanggul',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 47513000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Penataan Interior Dinas Pekerjaan Umum Dan Tata Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 101268750.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Cisarua',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.10',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 11658400.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1420000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT jalan Boscha - Wangunsari',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Bahan-Bahan Bakar dan Pelumas',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 201600000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2130000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Saraya',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 184030900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cipeundeuy - Ciroyom (DAK)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 634493900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Maribaya - Patrol (Lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Modal Peralatan Personal Computer',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 6732000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Benda Pos',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7250000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Saguling',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rehabilitasi Gedung SKPD',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 35640000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perbaikan Jembatan Wangunsari',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Standar Teknis Penataan Ruang Kawasan Pendidikan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 98307000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Biaya Penggandaan SPAM BJP',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 20187000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'REHAB JALAN KP. CAMPAKA RW.12 & KP. CILENGKRANG RW.07 & RW.08',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'RABAT BETON JALAN CIKAREUMBI',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pendataan Pemanfaatan Ruang pada DAS Citarum berbasis geospasial',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA PATARUMAN KEC. CIHAMPELAS',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jembatan Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perencanaan Pekerjaan Rutin Jembatan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pembangunan Sarana MCK Wilayah 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 35547500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA KERTAWANGI KECAMATAN CISARUA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 130000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jembatan Margaluyu I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Mekarsari - Cilame',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Cipeundeuy',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'RABAT BETON KP. CADAS GOROWONG RT.01/06',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Angkutan-Alat Angkutan Darat Bermotor-Kendaraan Dinas Bermotor Perorangan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 102732000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 6021000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Terminal Cililin',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Malaka - Cijenuk (Lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1800000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2130000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Perabot Kantor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 375000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Bahan-Bahan Bangunan dan Konstruksi - Belanja Pengadaan Pelumas',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 12045000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Gedung SKPD C',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA TANIMULYA KEC. NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'BELANJA MAKANAN DAN MINUMAN RAPAT',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 25000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM KP CINANGELA RT. 01/08 DESA MEKARSARI KEC NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Purabaya - Jati (Batujajar)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pekerjaan Berkala Jembatan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. LEGOK EMBOK RW.03',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Tata Guna Lahan di Kecamatan Batujajar',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembaharuan IKSI Daerah Irigasi Pasir Angin',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 68264000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2700000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. SINDANGSARI RW.12',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Saluran Irigasi Curug Sawer',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RT.04 RW.18 DESA JAYA MEKAR KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. PRAKAN RT.01 RW.10 DESA BOJONGKONENG KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pekerjaan Konstruksi Rehabilitasi Bendung Irigasi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Kantor dan Rumah Tangga-Alat Rumah Tangga-Alat Rumah Tangga Lainnya (Home Use)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5490000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin jembatan Cijambu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4800000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cililin - Sukatani',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1149600.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan TPT Gedung RSUD Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7809304657.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pekerjaan Pemeliharaan Jaringan Irigasi Paket II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 71331500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jembatan Cibenda',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Tagihan Telepon',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 33600000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pendampingan Penilaian Kinerja Standar Teknis Kawasan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75534000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rehabilitasi Gedung SKPD',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 45275000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3195000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rehabilitasi Jalan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Saluran Drainase Desa Padalarang Kecamatan Padalarang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehab Jl. Selacau - Lagadar',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 17040000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Parongpong',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Modal Personal Computer - Belanja Pengadaan Penunjang Kantor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 31763000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 5',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan MCK Desa Buninagara Kecamatan Sindangkerta',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perencanaan Pembangunan Sarana MCK Wilayah 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 51180500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Kb. Kalapa - Pasircalung ( lanjutan )',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi di Wilayah II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 161160000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Cilangkap I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 147058900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Bahan Komputer (Flashdisk, Hardisk, Kabel HDMI dan Mouse)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 23349000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Warung Tiwu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 161727766.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Benda Pos',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3750000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Standar Penilaian Pernyataan Mandiri PMPUMK',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cihanjuang - Bts Gegerkalong',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5962000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. SUKAMAJU RW.01',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10650000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTANSI PERENCANAAN SPAM II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 98527000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTANSI PERENCANAAN DRAINASE 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 51180500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. PASIR JEUNGJING RW.24',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cukang Batu 3',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Jasa Pendampingan Integrasi Perencanaan Ruang dan WebGIS',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75534000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 7946000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DED Drainase Jalan Dalam Kota Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cukang Batu 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan MCK Desa Sirnaraja Kecamatan Cipeundeuy',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 20000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jembatan Paket 5',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. PASIRHAUR RW.14 DESA BOJONGKONENG KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASE JALAN BOSCHA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3750000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. BABAKAN BILIK RW.15 DESA CILAME KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cikawari',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Legog Barong',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN KP. BONGAS RT.001 RW.003',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Modal Personal Computer',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 52995000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM LEBAK GEDE CIHAMPELAS RW. 03 DESA BOJONGKONENG KEC. NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 85000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Jasa Konsultansi Penyusunan Peta Dasar',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 99534000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 7',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4199500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Parakanwangi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pembayaran Pajak, Bea, dan Perizinan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 17120000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5680000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Standar Operasional Penilaian PKKPR non Usaha Mikro Rendah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja LIFT Gedung SKPD C',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Materi Akademis Raperbup Penerapan Sanksi Administratif Pelanggaran Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4970000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perencanaan Pembangunan Sarana MCK Wilayah 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 16633500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN TUGU NANAS',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 12780000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Standar Kinerja Kawasan Ruang Terbuka Hijau dan Jalur Pejalan Kaki',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 98307000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTASI PENGAWASAN SPAM III',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 99259000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. KICAU RT.05/01 DESA JAYAMEKAR KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Besar-Alat Besar Darat-Excavator',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 110000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT Jalan H. Gofur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.02',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Penggandaan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4500000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan berkala Jembatan Margaluyu IV',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rekonstruksi Jalan 6',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Besar-Alat Besar Darat-Loader',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 8520000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Besar-Alat Besar Darat-Compacting Equipment',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Usulan Standar Harga Satuan DPUTR untuk T.A. 2026',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 63267000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN TPT KP. CIHAMPELAS RT.05/05',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 150000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cikubang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rekonstruksi Jalan 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan Kantor Kecamatan Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 139851500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 6',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Drainase Jalan Kiwi Kayu Ambon Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. SUKAMULYA RW.25 DESA PADALARANG KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Penentuan Lokasi Stasiun Curah Hujan di Wilayah Kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 90427000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2840000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 30000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Gedung SKPD A',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT RW 17 Desa Campaka mekar',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASE JALAN DALAM KOTA LEMBANG (GANG MURHADI RW.02)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. CIMERANG RT.04 RW.06 DESA CIMERANG KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jalan Kabupaten Wilayah UPT I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi PN. Kertas (Blok Tagog)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 185000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Penyusunan Pendaftaran Huruf Daftar Nomor Bangunan Gedung Negara Kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 239322666.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rehabilitasi Jembatan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 29600000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. CIKADU RW.13',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 175000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Cilumber-Cikole',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penataan Interior Dinas Pekerjaan Umum dan Tata Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Pemetaan Potensi Rawan Banjir pada Sub DAS Cidadap dan Cipicung',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5969500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN MEKARWANGI',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN DRAINASE DESA CIHIDEUNG KEC. PARONGPONG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100614208.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rehabilitasi Jalan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 170000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM RW 02 DESA MANDALAMUKTI KECAMATAN CIKALONG WETAN',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 80000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Pasir Angin',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 153164970.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Cidadap',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jembatan Margaluyu II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. CIJEUNGJING DESA KERTAMULYA KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 70000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Jasa Konsultansi Penyusunan RDTR WP Cililin',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 320472000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Maribaya - Puncak Eurad (Lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN TUGU NANAS KP.MUTIARA/PPI',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cukang Batu 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASE JL. SUMANTRI & CINTALAKSANA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT dan Bronjong Jalan Celak-Gununghalu',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Cilangkap I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 176298894.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pekerjaan Rehabilitasi Jaringan Irigasi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 71331500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Panorama II Belakang BRI Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 720000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1420000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM RT. 03 RW. 08 KP. CIPUTRI DESA LANGENSARI KECAMATAN LEMBANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 205000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. SINDANGSARI RW.06',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Tanggul Kali Cikatomas',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 170000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cangkorah-Bts. Leuwigajah (lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. NANGGERANG RW.20 DESA TAGOGAPU KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASRANA (SPAM) RW.09 BOJONGSUREN DESA TAGOGAPU KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 45000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN TANJAKAN CIPALEM KP. CIPALEM RW.008',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Angkutan-Alat Angkutan Darat Bermotor-Kendaraan Dinas Bermotor Perorangan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 73380000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. SUDIMAMPIR RW 18',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. RANCABALI RT.04/RW.04',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Data Geospasial Pemanfaatan Ruang Kawasan Pertanian',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. PASIR HAUR RT.04 RW.13 DESA BOJONGKONENG KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Malaka - Cijenuk',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN DRAINASE DESA CIPADA KEC. CIKALONGWETAN',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Review DED Pekerjaan Penggantian Jembatan Rawabogo',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Bahan-Bahan Bakar dan Pelumas',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 191171400.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 10',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 14200000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 30240000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5900000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Rancabali',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Padaasih - Bts Cimahi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 6',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pembangunan Sarana MCK Wilayah 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 15000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Alat Tulis Kantor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 29728500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 6684000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Perkada Insentif Disinsentif Penataan Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 81534000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Besar-Alat Besar Darat-Hauler',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 30000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Kertas dan Cover',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 68065100.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rehabilitasi Jalan Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RT.12 RW.21',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4800000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP. PASIR KUNTUL RT.01 RW.03 DESA BOJONGKONENG KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Tanggul Kali Cibogo',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Jembatan Rawabogo',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 8000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 8587400.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cihampelas-Sayuran',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Perabot Kantor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 15058700.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Sarana Drainase Desa/Lingkungan di Kp. Sukamaju RW 01 Desa Cilame Kec. Ngamprah Kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rehabilitasi Jalan Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 170000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN DRAINASE DESA CILAME KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Jasa Kontribusi Asosiasi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 180000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT/DRAINASE KP. NANGGERANG RW.001',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Sewa Bangunan Gedung Tempat Pertemuan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2500000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Modal Peralatan Personal Computer - Belanja Pengadaan Penunjang Kantor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 12235000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Cimeta',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10380000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pembayaran Pajak, Bea, dan Perizinan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 43500000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Cinengah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Cilangkap III',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 147058900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Pembangunan TPT Gedung RSUD Lembang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 448224000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Sp. Tagogapu - Salakuning',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA CILAME KEC. NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 85000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'pemeliharaan Rutin Jembatan Cikande 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Sawah Lega',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 646627644.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Standar Penilaian Persetujuan Kesesuaian Kegiatan Pemanfaatan Ruang Usaha Mikro Rendah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Cilangkap V',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 165070900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3195000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Konsultansi Pendampingan Persetujuan Substansi Rencana Detail Tata Ruang WP Padalarang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Maribaya-Patrol',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Langganan Jurnal/Surat Kabar/Majalah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 25001000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Tata Guna Lahan di Kecamatan Padalarang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 31742400.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perbaikan badan Jalan dan Pembangunan Turap/Talud/Bronjong Jl. Nanggerang - Karyamukti',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RT.01 RW.09 DESA CILAME KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5040000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cilanang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) CISALADA - PASIRLEMU DESA SIRNAJAYA KECAMATAN GUNUNGHALU',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 900000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Drainase Kp. Nurusalam RW.02 Desa Sukamanah Rongga',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Perencanaan Teknis Pemeliharaan Jaringan Irigasi Paket I',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DED Longsoran dan Perbaikan Badan Jalan Paket 3',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Tanggul di Saluran Ciburial',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 161379848.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 6450000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Standar Kinerja Penataan Ruang Kawasan Perumahan dan Permukiman',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 98307000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Purabaya - Jati (Batujajar) (Lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 11',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Rancapanggung- Ugrem',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pengawasan Pemeliharaan Berkala Jembatan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Cikurutug 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rehabilitasi Jembatan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Jambudipa - Mekarwangi (Bts. Cimahi)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1110200.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Pemeliharaan Alat Angkutan-Alat Angkutan Darat Bermotor-Kendaraan Bermotor Beroda Dua',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 30000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5325000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA TAGOGAPU KEC. PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'BIAYA UMUM SPAM BJP',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10794900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DRAINASE JALAN BARUADJAK RW.06',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Saluran Drainase Desa Cicangkanggirang Kecamatan Sindangkerta',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DED Longsoran dan Perbaikan Badan Jalan Paket 4',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Sarana Darinase Desa/Lingkungan di Kp. Cinangela RW 014 Desa Cilame Kec. Ngamprah Kabupaten Bandung Barat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM BABAKAN CIANJUR RW. 10 DESA GADOBANGKONG KEC. NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 85000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'DED Longsoran dan Perbaikan Badan Jalan Paket 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTANSI PENGAWASAN SPAM II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 99259000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Jatinenggang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 185036560.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Drainase Kp.Sukamaju RW 05 Desa Cigugur girang Parongpong',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SPN-Kertawangi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Rajamandala',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 166721370.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Air Baku di Daerah Aliran Sungai Wilayah Tengah',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97328500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Tanggul di Saluran Cikahuripan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 161379848.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 6035000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jalan Paket 2',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3903300.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN KP. CIKADU RW.14',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 150000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Kajian Tata Guna Lahan di Kecamatan Parongpong',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan TPT KP. KEBONHUI RW. 004 PARONGPONG, CIGUGURGIRANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'RABAT BETON JALAN SUNTENJAYA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RT.11 RW.25',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT & DRAINASE KP. CILEDUG RW.01 (Panjang = 227 M 7 Tinggi = 2,2 M)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 17750000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Konsultansi Pendampingan Bantuan Teknis Penetapan Ranperkada RDTR',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 90408000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rekonstruksi Jalan 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jl.Tjg.Wangi-Kidangpananjung-Muka Payung',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4365506100.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan nanggeleng-sirnaraja',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Penyusunan Perangkat Lunak Bangunan Ber-PBG Wilayah Kecamatan Batujajar',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 102825000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'BU SPAM 1',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 10000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Rekonstruksi Jalan Paket 8',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 88116346.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) KP.SUDIMAMPIR RW.03 DESA PADALARAN KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 65000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Rancapanggung-Cikadu (Lanjutan)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 9940000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cilaja',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT Kp. Pameungpeuk RW 23 Desa Sukamanah Rongga',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Ciririp - Bangsaya - Buninagara (Bts.Ciwidey)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'JASA KONSULTANSI PERENCANAAN SPAM III',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 98527000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5000200.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3408000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Konsultansi Individu Pendampingan Fasilitasi Provinsi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50517000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN DRAINASE DESA JAYAGIRI KECAMATAN LEMBANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jembatan Paket 4',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Lembur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2790000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Cipatik',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 93880000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Digitalisasi dan Data Security Penataan Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 99534000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) PARIGI MEKAR DESA TAGOGAPU KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 45000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Jaringan Irigasi DI. Cilangkap II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 165070900.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cikole - Cikarumbi',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA (SPAM) RW.13 DESA PAKUHAJI KECAMATAN NGAMPRAH',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 55000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Standar Penilaian Pelaksanaan Kesesuaian Kegiatan Pemanfaatan Ruang',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75534000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'HOTMIX JALAN RW.08',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Survey Kondisi Jembatan Paket 3',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'TPT JALAN CIKAHURIPAN RW.02',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 200000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jembatan Cikadongdong',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA WENINGGALIH KEC. SINDANGKERTA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 75000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 14950000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Rehabilitasi Jalan Cililin - Budiharja',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1000000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN TPS3R DESA CIBOGO KECAMATAN LEMBANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 66000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jalan Cijenuk - Puncaksari /Pasirpogor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 2500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 3049600.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Pekerjaan Penggantian Jembatan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 320000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jalan Kabupaten Wilayah UPT II',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 1500000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN TPS3R DESA BATUJAJAR TIMUR KECAMATAN BATUJAJAR',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 66000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'SARANA DAN PRASARANA SPAM DESA CIHANJUANG RAHAYU KEC. PARONGPONG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 80000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Perencanaan Rekonstruksi Jalan 4',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 300000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan Turap/Talud/Bronjong Jalan Gununghalu - Datarpuspa',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 400000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 35500000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Rutin Jembatan Cihampelas',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pemeliharaan Berkala Jembatan Cisarua Hilir (Cowal)',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor-Bahan Komputer',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 44809000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'FS SPAM WILAYAH UTARA',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 16633500.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Makanan dan Minuman Rapat',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 4260000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Daerah Irigasi Radio',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 969941466.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Lembur',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 5580000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Belanja Alat/Bahan untuk Kegiatan Kantor- Bahan Cetak',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 12605100.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'PEMBANGUNAN TPS3R DESA PADALARANG KECAMATAN PADALARANG',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 66000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Penyusunan Instrumen Pemanfaatan Ruang pada Kawasan Permukiman',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 97137000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Pembangunan MCK Desa Citalem Kecamatan Cipongkor',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 100000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+paketpekerjaanmasjaki::create([
+    'profiljenispekerjaan_id' => null,
+    'paketstatuspekerjaan_id' => null,
+    'sumberdana_id' => 4,
+    'tahunpilihan_id' => 12,
+    'user_id' => 20,
+    'bulanrekap_id' => 10,
+    'namapekerjaan' => 'Jasa Konsultansi Pengawasan Pekerjaan Rutin Jembatan',
+    'cvptpenyedia' => null,
+    'nib' => null,
+    'nilaikontrak' => 50000000.00,
+    'jeniskontrak' => 'Harga Borongan',
+    'karakteristikkontrak' => 'Tahun Tunggal',
+    'bulanmulai' => 'Oktober',
+    'bulanselesai' => 'Desember',
+    'progress' => 100
+]);
+
+// paketpekerjaanmasjaki::create([
+//     'profiljenispekerjaan_id' => null,
+//     'paketstatuspekerjaan_id' => null,
+//     'sumberdana_id' => 4,
+//     'tahunpilihan_id' => 12,
+//     'user_id' => 20,
+//     'bulanrekap_id' => 10,
+//     'namapekerjaan' => 'Belanja Lembur',
+//     'cvptpenyedia' => null,
+//     'nib' => null,
+//     'nilaikontrak' => 2790000.00,
+//     'jeniskontrak' => 'Harga Borongan',
+//     'karakteristikkontrak' => 'Tahun Tunggal',
+//     'bulanmulai' => 'Oktober',
+//     'bulanselesai' => 'Desember',
+//     'progress' => 100
+// ]);
+
+
 
 
 agendapelatihan::create([
@@ -11862,7 +31504,7 @@ agendapelatihan::create([
 
 agendapelatihan::create([
             'materipelatihan_id'   => null,
-            'kategoripelatihan_id' => 2,
+            'kategoripelatihan_id' => 1,
             'pesertapelatihan_id'  => null,
             'user_id'              => 7, // contoh user id
             'jampelajaran_id'      => null,
