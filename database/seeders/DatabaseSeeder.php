@@ -6154,15 +6154,15 @@ headerberanda::create([
     'header' => '/assets/gambarbaru/jakon3.jpeg',
 ]);
 
-headerberanda::create([
-    'judul' => 'Transparan dan Efisien',
-    'header' => '/assets/gambarbaru/padalarang.avif',
-]);
+// headerberanda::create([
+//     'judul' => 'Transparan dan Efisien',
+//     'header' => '/assets/gambarbaru/padalarang.avif',
+// ]);
 
-headerberanda::create([
-    'judul' => 'Peningkatan Kualitas Infrastruktur',
-    'header' => '/assets/gambarbaru/padalarang2.jpg',
-]);
+// headerberanda::create([
+//     'judul' => 'Peningkatan Kualitas Infrastruktur',
+//     'header' => '/assets/gambarbaru/padalarang2.jpg',
+// ]);
 
 artikeljakonmasjaki::create([
     'user_id'    => 1, // ID user yang sesuai
